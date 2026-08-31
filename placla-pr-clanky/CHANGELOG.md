@@ -1,5 +1,8 @@
 # Changelog skillu placla-pr-clanky
 
+## 0.2.0 (2026-08-31)
+Nový `references/integrace.md`: související nástroje (Search Console, GA4, Collabim, Marketing Miner, Semrush, Monitora a další) podle scénářů. Dvojí role: použít nástroj, když je připojený (konektor, API klíč v prostředí, nebo ruční export), a nabídnout uživateli, že nástroj existuje, ve chvíli, kdy by jeho data změnila odpověď. Zásady nabízení: zdarma před placenými, jednou a dost, vždy i cesta bez nástroje, žádné tlačení do útraty; výsledek nabídky se zapisuje do profilu inzerenta. Odkazy ze scénářů Témata a Měření a ze seznamu referenčních souborů.
+
 ## 0.1.6 (2026-08-31)
 Do výčtu nástrojů konektoru v sekci Tři režimy práce doplněn `odpovez_na_reklamaci` (scénář Schválení ho používal, ve výčtu chyběl). Návod na instalaci v README a soubory v `dist/` už nenesou číslo verze v názvu (`placla-pr-clanky.zip`, `placla-pr-clanky.skill`), aby odkazy a postup platily pro každou verzi; verze se čte z tohoto changelogu.
 

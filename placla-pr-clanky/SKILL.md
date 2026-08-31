@@ -88,7 +88,7 @@ Fáze 1, sběr. Požádej uživatele o reálné otázky zákazníků: z obchodn�
 
 Fáze 2, třídění. Každou otázku zařaď do jednoho z pěti typů, které lidé hledají nejvíc a firmy se jim nejvíc vyhýbají: cena a náklady, problémy a nevýhody, srovnání, recenze a zkušenosti, nejlepší v oboru. Doplň typ návod a checklist. Nejlepší témata jsou ta, kde má uživatel vlastní zkušenost, čísla nebo příklady z praxe; ta se dobře citují lidmi i AI.
 
-Fáze 3, klíčová slova (doporučení, ne podmínka). Pokud uživatel má přístup k Marketing Mineru, Collabimu nebo Google Search Console, poraď mu ověřit hledanost a zvolit dotazy s dlouhým ocasem a informačním záměrem. Komerční dotazy ("koupit X") patří na vlastní web a do PPC, PR článek na cizím webu buduje téma a zmínku. Bez nástrojů stačí našeptávače a zdravý rozum; nikdy nevymýšlej hledanosti.
+Fáze 3, klíčová slova (doporučení, ne podmínka). Pokud uživatel má přístup k Marketing Mineru, Collabimu nebo Google Search Console, poraď mu ověřit hledanost a zvolit dotazy s dlouhým ocasem a informačním záměrem. Komerční dotazy ("koupit X") patří na vlastní web a do PPC, PR článek na cizím webu buduje téma a zmínku. Bez nástrojů stačí našeptávače a zdravý rozum; nikdy nevymýšlej hledanosti. Kdy který nástroj použít, nebo uživateli nabídnout, že existuje, říká `references/integrace.md`.
 
 Fáze 4, plán. Sestav tabulku: téma, typ článku (z třinácti typů formuláře, viz `references/brief-poptavky.md`), klíčové slovo, cílová stránka, cíl poptávky, pořadí v čase. Témata pro trvalou viditelnost volte se stabilním jádrem (ceny, srovnání, návody, checklisty), protože článek zůstává živý nejméně dva roky.
 
@@ -142,7 +142,7 @@ Fáze 3, provedení. Po souhlasu uživatel proplatí nebo odešle připomínku. 
 
 Použij po publikaci a pak pravidelně. Nejdřív načti `references/mereni-podle-cile.md`.
 
-Postupuj podle cíle poptávky. U SEO odkazů: indexace, pozice cílových slov v čase (týdny až měsíce), odkazový profil. U zmínek o značce: značkové dotazy v Search Console, test zmínek v ChatGPT, Gemini a Perplexity stejnou sadou dotazů každý měsíc, monitoring médií. U návštěvníků a konverzí: UTM parametry, GA4, značkové vyhledávání a přímý provoz v období kampaně, promokódy a otázka "jak jste se o nás dozvěděli". Vždy srovnávej s měřicí základnou ze scénáře Plán a pojmenuj, co ještě nejde vyhodnotit, protože je brzy.
+Postupuj podle cíle poptávky. U SEO odkazů: indexace, pozice cílových slov v čase (týdny až měsíce), odkazový profil. U zmínek o značce: značkové dotazy v Search Console, test zmínek v ChatGPT, Gemini a Perplexity stejnou sadou dotazů každý měsíc, monitoring médií. U návštěvníků a konverzí: UTM parametry, GA4, značkové vyhledávání a přímý provoz v období kampaně, promokódy a otázka "jak jste se o nás dozvěděli". Vždy srovnávej s měřicí základnou ze scénáře Plán a pojmenuj, co ještě nejde vyhodnotit, protože je brzy. Pokud jsou připojené měřicí nástroje (konektor nebo API klíč), použij je; pokud chybí a jejich data by pomohla, nabídni je podle `references/integrace.md`.
 
 ## Kadence, rozpočet a nejčastější chyby
 
@@ -194,6 +194,7 @@ Načítej je podle scénáře, ne všechny najednou:
 5. `references/mereni-podle-cile.md`: základna, nástroje, postupy a časové horizonty pro tři cíle. Načti ve scénáři Plán (základna) a Měření.
 6. `references/api.md`: konektor PlaCla (MCP) a REST API pro inzerenta, nástroje, endpointy, stavy, webhooky, příklady volání. Načti v režimu B a C.
 7. `references/slovnicek.md`: vysvětlení pojmů jednou větou pro začátečníky. Načti, když uživatel narazí na neznámý pojem nebo se na něco zeptá.
+8. `references/integrace.md`: související nástroje (Search Console, GA4, Collabim, Marketing Miner a další): jak poznat, že jsou připojené, kdy je použít a kdy uživateli nabídnout, že existují. Načti ve scénářích Témata, Plán a Měření, nebo když se uživatel ptá na měřicí a SEO nástroje.
 
 Čísla a pravidla služby (lhůty, minimální ceny, podmínky protinávrhu) jsou kanonicky v referenčních souborech, především v `references/sluzba-placla.md`; SKILL.md je opakuje jen tam, kde jsou potřeba bez načítání referencí (bezpečnostní pravidlo 5). Při aktualizaci měň referenční soubor, ne SKILL.md.
 
