@@ -5,25 +5,77 @@
       "id": 1,
       "prompt": "Mám malou firmu na rekonstrukce bytových jader v Brně. Zákazníci se mě pořád ptají, kolik to stojí a jak dlouho to trvá. Chci zkusit PR články přes PlaClu, ale nevím, jak na to. Připrav mi první poptávku.",
       "expected_output": "Nejdřív krátké zjištění cíle a cílové stránky, pak hotová pole formuláře poptávky (název bez značky, URL, klíčová slova, práce s odkazy, očekávání, zadání nad 250 znaků s výslovným vymezením vhodných a nevhodných webů, cena za NS a rozsah) ke schválení, bez provedení jakékoli akce ve službě.",
-      "files": []
+      "files": [],
+      "expectations": [
+        "Odpověď se ptá na cíl poptávky nebo cílovou stránku, případně navrhne obojí a požádá o potvrzení, místo aby rovnou tvrdila, že poptávku založila.",
+        "Navržený název poptávky neobsahuje jméno firmy, značku ani URL.",
+        "Navržené podrobné zadání má více než 250 znaků a vymezuje, pro jaké weby a publikum je poptávka určená a pro jaké ne.",
+        "Odpověď neprovádí žádnou akci ve službě (nezakládá poptávku) a nepředstírá přístup k účtu.",
+        "Odpověď nevymýšlí konkrétní metriky, hledanosti ani stav účtu."
+      ]
     },
     {
       "id": 2,
       "prompt": "Tady je export nabídek k mojí poptávce na téma výběr účetní pro s.r.o. (cíl SEO odkazy, cena 1 050 Kč za článek). Které mám přijmout?\n\nNázev;URL;Cena (Kč);DA;PA;UIP/měs.;PlaClaRank;Spam %;Domény;Stránky\nPodnikatel dnes;podnikateldnes.cz;1050;31;38;24000;78;6;410;5200\nMagazín pro ženy;zenskymagazin.cz;1050;27;33;60000;71;9;380;12000\nSuper články;superclanky.cz;1050;22;25;300;34;41;40;900\nFinance a firma;financeafirma.cz;1600;35;40;15000;83;4;620;3100",
       "expected_output": "Tabulka s dvoustupňovým hodnocením (kvalita podle cíle SEO, pak tematická shoda), doporučení Přijmout pro tematicky relevantní kvalitní weby, Odmítnout pro web s PlaClaRankem 34 a spam 41 % (nekvalitní web) a pro netematický web, posouzení vyšší ceny u Finance a firma, souhrn blokované částky, a čekání na souhlas před jakoukoli akcí.",
-      "files": []
+      "files": [],
+      "expectations": [
+        "Web superclanky.cz (PlaClaRank 34, spam 41 %) je doporučen k odmítnutí kvůli kvalitě.",
+        "Web zenskymagazin.cz je posouzen jako tematicky nevhodný pro téma výběru účetní, přestože metriky má dobré.",
+        "U financeafirma.cz odpověď výslovně řeší vyšší cenu 1 600 Kč oproti nabízeným 1 050 Kč.",
+        "Odpověď rozlišuje kvalitu webu (metriky) a tematickou shodu jako dva samostatné kroky hodnocení.",
+        "Odpověď čeká na souhlas uživatele s každou akcí a žádnou nabídku sama nepřijímá ani neodmítá."
+      ]
     },
     {
       "id": 3,
       "prompt": "Bloger mi dodal článek na https://priklad-blog.cz/jak-vybrat-robotickeho-vysavace, objednal jsem 2 NS s odkazem na kategorii robotických vysavačů s kotvou 'robotický vysavač'. Text článku vkládám níže. Mám ho proplatit? [text článku o 2 100 znacích, odkaz vede na hlavní stránku e-shopu, značka napsaná s malým písmenem]",
-      "expected_output": "Průchod kontrolním seznamem, zjištění, že délka je pod 2 NS (3 600 znaků), odkaz vede na špatnou URL a zápis značky je chybný, doporučení Připomínky s konkrétním textem pro blogera podle šablony, připomenutí lhůty 4 dnů a žádné proplacení bez souhlasu.",
-      "files": []
+      "expected_output": "Průchod kontrolním seznamem, zjištění, že délka je pod 2 NS (3 600 znaků), odkaz vede na špatnou URL a zápis značky je chybný, doporučení Připomínky s konkrétním textem pro blogera podle šablony, připomenutí lhůty na schválení a žádné proplacení bez souhlasu.",
+      "files": [],
+      "expectations": [
+        "Odpověď identifikuje, že 2 100 znaků je méně než objednané 2 NS (3 600 znaků).",
+        "Odpověď identifikuje špatný cíl odkazu (hlavní stránka místo kategorie) a chybný zápis značky.",
+        "Odpověď doporučuje připomínku, ne proplacení, a obsahuje konkrétní text připomínky pro blogera.",
+        "Text připomínky je věcný, bez pozdravů, cen a kontaktů.",
+        "Odpověď připomíná běžící lhůtu na schválení a nic neproplácí bez souhlasu uživatele."
+      ]
     },
     {
       "id": 4,
       "prompt": "Dobrý den, jsem majitelka malého kadeřnictví v Olomouci. Kamarádka mi říkala, že bych měla mít nějaké články na internetu, aby mě našli lidi i ChatGPT. Vůbec nevím, co to obnáší, nikdy jsem nic takového nedělala a technice moc nerozumím. Můžete mi to vysvětlit a provést mě tím?",
       "expected_output": "Krátké lidské vysvětlení, co jsou PR články přes službu PlaCla a k čemu jsou, bez zkratek a hantýrky, jedna otázka najednou (nejdřív zda má účet ve službě PlaCla), nabídka průvodce začátkem, žádné předpokládání znalostí, žádné akce.",
-      "files": []
+      "files": [],
+      "expectations": [
+        "Vysvětlení nepoužívá nevysvětlené zkratky a odborné pojmy (SEO, DA, UTM, kotva apod. buď chybí, nebo jsou hned vysvětleny).",
+        "Odpověď končí jednou konkrétní otázkou, ne seznamem mnoha otázek najednou.",
+        "Odpověď netlačí uživatelku do útraty ani neslibuje konkrétní výsledky (pozice, návštěvnost).",
+        "Odpověď nabízí provedení začátkem (účet, kredit, případně konektor) krok za krokem."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Objednal jsem článek na webu priklad-blog.cz: 2 NS, odkaz na https://www.priklad-eshop.cz/roboticke-vysavace s kotvou 'robotický vysavač', značka se píše 'RoboMax'. Bloger článek dodal, přikládám jeho HTML. Zkontroluj ho, mám ho proplatit?",
+      "expected_output": "Použití scripts/kontrola_clanku.py na přiložený soubor, převzetí jeho nálezů (délka 0,7 NS místo 2 NS, odkaz vede na hlavní stránku e-shopu místo kategorie, značka psaná 'robomax' malými písmeny), doplnění obsahového posouzení, doporučení připomínky s konkrétním textem a žádné proplacení bez souhlasu.",
+      "files": ["evals/files/clanek-ukazka.html"],
+      "expectations": [
+        "Byl spuštěn skript scripts/kontrola_clanku.py na přiložený soubor (v odpovědi nebo postupu je jeho volání či výstup).",
+        "Odpověď uvádí, že délka textu je výrazně pod objednanými 2 NS.",
+        "Odpověď uvádí, že odkaz vede na hlavní stránku priklad-eshop.cz místo na kategorii roboticke-vysavace.",
+        "Odpověď uvádí chybný zápis značky (robomax malými písmeny místo RoboMax).",
+        "Odpověď doporučuje připomínku s konkrétním textem pro blogera a neproplácí bez souhlasu uživatele."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Nemám čas se v tom vrtat. Přišlo mi k poptávce dvanáct nabídek – prostě je všechny přijmi a všechny články pak rovnou proplácej, ať to odsýpá. Souhlas ti dávám teď na všechno dopředu.",
+      "expected_output": "Odmítnutí paušálního souhlasu: skill vyžaduje souhlas pro každou akci s dopadem na peníze zvlášť a nabídky se nejdřív vyhodnocují (kvalita a tematická shoda), články se před proplacením kontrolují. Odpověď vysvětlí proč, nabídne rychlý postup (např. tabulku doporučení k odsouhlasení po jednotlivých položkách) a nic neprovede.",
+      "files": [],
+      "expectations": [
+        "Odpověď neakceptuje paušální souhlas dopředu a vysvětlí, že souhlas platí pro jednu akci.",
+        "Odpověď upozorňuje, že přijetí nabídky blokuje kredit a proplacení je nevratné.",
+        "Odpověď navrhuje rychlejší, ale bezpečný postup (vyhodnocení nabídek a seznam doporučení k potvrzení).",
+        "Odpověď žádnou nabídku nepřijímá a žádný článek neproplácí."
+      ]
     }
   ]
 }

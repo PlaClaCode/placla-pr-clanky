@@ -2,6 +2,8 @@
 
 Slouží dvěma situacím: příprava vlastního textu (druh Pouze publikace, nebo podklad pro blogera) a kontrola dodaného článku před proplacením.
 
+Měřitelné body kontrolního seznamu (dostupnost, doména, délka, odkazy, kotvy, zápis značky) kontroluje deterministicky `scripts/kontrola_clanku.py`; pokud můžeš spouštět skripty, začni jím a jeho nálezy převezmi. Tento soubor pokrývá zbytek: obsah, strukturu a posouzení, co je a co není důvod k připomínce.
+
 ## Obsah
 
 1. Co dělá PR článek užitečným pro čtenáře, vyhledávače i AI

@@ -40,12 +40,12 @@ Některé kroky ve službě PlaCla mají okamžitý dopad na peníze nebo jsou n
 Podrobnosti, pravidla a všechna pole formulářů jsou v `references/sluzba-placla.md`. Načti ho, kdykoli si nejsi jistý postupem nebo pravidlem.
 
 1. Inzerent se zaregistruje (volba "Jsem inzerent", login je uživatelské jméno, ne e-mail; na jeden e-mail lze mít více účtů, což využívají agentury pro oddělení klientů; agenturní účet s více konzultanty zřizuje podpora).
-2. Inzerent zadá poptávku: buď zadání pro redakci webu (bloger článek napíše a publikuje), nebo dodá hotový text (bloger jej jen umístí), nebo si nechá text napsat redakcí PlaCla a publikuje ho sám. Cenu za normostranu (1 NS = 1 800 znaků) určuje inzerent; doporučená cena je 800 Kč za NS, minimum 450 Kč za NS.
-3. Poptávka je aktivní, jakmile má inzerent dostatečný kredit (dobití od 1 500 Kč bez DPH, převodem nebo kartou). Aktivní poptávku vidí hned všichni blogeři.
+2. Inzerent zadá poptávku: buď zadání pro redakci webu (bloger článek napíše a publikuje), nebo dodá hotový text (bloger jej jen umístí), nebo si nechá text napsat redakcí PlaCla a publikuje ho sám. Cenu za normostranu (1 NS = 1 800 znaků) určuje inzerent; doporučenou a minimální cenu ukazuje formulář a `references/brief-poptavky.md`.
+3. Poptávka je aktivní, jakmile má inzerent dostatečný kredit (minimální dobití a způsoby platby ukazuje Pokladna). Aktivní poptávku vidí hned všichni blogeři.
 4. Přicházejí nabídky jednotlivých webů. Web může nabídnout i vyšší cenu, než inzerent zadal. Služba PlaCla nikomu předem neposílá seznam webů ani orientační ceny; výběr se dělá až z nabídek.
-5. U každé nabídky inzerent vidí název, URL a popis webu, cenu, PlaClaRank (0 až 100), verdikt kvality (Zlatý, Stříbrný, Bronzový, Neprošel sítem), DA, PA, spam skóre, návštěvnost za měsíc, odkazující domény, indexované stránky, trend DA a zda už na webu inzeroval. Nabídku lze přijmout, přijmout s nižší cenou (jen u webů, které to povolily; nejméně 75 % nabídnuté ceny), odložit, odmítnout nebo web zablokovat.
-6. Po přijetí se cena zablokuje z kreditu. Bloger má 3 kalendářní dny na napsání a vložení URL článku, jinak se nabídka stornuje a kredit uvolní.
-7. Inzerent má 4 kalendářní dny na schválení (proplacení) nebo připomínku. Kredit se odečte až po schválení. Bez reakce jde objednávka do řešení sporů, obě strany mají 3 dny na vyjádření a poté rozhoduje obsluha PlaCly.
+5. U každé nabídky inzerent vidí název, URL a popis webu, cenu, PlaClaRank (0 až 100), verdikt kvality (Zlatý, Stříbrný, Bronzový, Neprošel sítem), DA, PA, spam skóre, návštěvnost za měsíc, odkazující domény, indexované stránky, trend DA a zda už na webu inzeroval. Nabídku lze přijmout, přijmout s nižší cenou (jen u webů, které to povolily; podmínky v `references/vyber-webu.md`), odložit, odmítnout nebo web zablokovat.
+6. Po přijetí se cena zablokuje z kreditu. Bloger má lhůtu na napsání a vložení URL článku (bezpečnostní pravidlo 5), jinak se nabídka stornuje a kredit uvolní.
+7. Inzerent má lhůtu na schválení (proplacení) nebo připomínku (bezpečnostní pravidlo 5). Kredit se odečte až po schválení. Bez reakce jde objednávka do řešení sporů, obě strany mají lhůtu na vyjádření a poté rozhoduje obsluha PlaCly.
 8. Zaplacený článek zůstává na webu nejméně 24 měsíců jako běžná součást obsahu přístupná z hlavní stránky nebo sekce. Bloger nesmí schválený článek měnit ani do něj vkládat cizí odkazy. Pokud článek do dvou let od zaplacení zmizí nebo se změní, inzerent u něj otevře tzv. problém (připomínka k proplacenému obchodu) a služba PlaCla zjedná nápravu, nebo vrátí cenu.
 
 Cena článku začíná na několika stech korunách, průměr je kolem 1 000 Kč. Publikace bývá do 3 až 4 dnů, některé weby publikují tentýž den. Podpora funguje na chatu, telefonu (606 120 081) a e-mailu, denně 6 až 20 h.
@@ -122,7 +122,7 @@ Fáze 1, data. V režimu A požádej o export nabídek (tlačítko Export nabíd
 
 Fáze 2, dvoustupňový výběr. PlaClaRank a verdikt měří kvalitu a důvěryhodnost webu, ne shodu s tématem. Proto nejdřív odfiltruj weby, které neprošly sítem nebo nesplňují práh pro daný cíl, a teprve potom posuď tematickou relevanci z názvu, URL a popisu webu (a pokud můžeš, z úvodní stránky webu). Prahy a bodování jsou v referenčním souboru.
 
-Fáze 3, doporučení. Sestav tabulku: web, cena, kvalita (verdikt, PlaClaRank, DA, spam, návštěvnost), tematická shoda (přímý obor, příbuzné publikum, nesouvisí), doporučení (Přijmout, Odložit, Odmítnout) a důvod. Důvod odmítnutí uveď uživateli; ve formuláři se vybírá z nabídky (netematický web k poptávce, nekvalitní web, příliš drahá nabídka s uvedením adekvátní ceny, jiný důvod) a slouží službě PlaCla jako zpětná vazba, blogerovi se neposílá. Odmítnutí je vůči blogerovi tiché, nenavrhuj mu psát vysvětlení. U nabídek s vyšší cenou posuď, zda ji kvalita a relevance ospravedlňují; pokud web povolil nižší cenu (příznak lower_price_allowed), navrhni protinávrh, nejméně 75 % nabídnuté ceny. Upřednostňuj weby, kde uživatel ještě neinzeroval, pokud nechce cíleně opakovanou přítomnost na jednom webu.
+Fáze 3, doporučení. Sestav tabulku: web, cena, kvalita (verdikt, PlaClaRank, DA, spam, návštěvnost), tematická shoda (přímý obor, příbuzné publikum, nesouvisí), doporučení (Přijmout, Odložit, Odmítnout) a důvod. Důvod odmítnutí uveď uživateli; ve formuláři se vybírá z nabídky (netematický web k poptávce, nekvalitní web, příliš drahá nabídka s uvedením adekvátní ceny, jiný důvod) a slouží službě PlaCla jako zpětná vazba, blogerovi se neposílá. Odmítnutí je vůči blogerovi tiché, nenavrhuj mu psát vysvětlení. U nabídek s vyšší cenou posuď, zda ji kvalita a relevance ospravedlňují; pokud web povolil nižší cenu (příznak lower_price_allowed), navrhni protinávrh za podmínek v referenčním souboru. Upřednostňuj weby, kde uživatel ještě neinzeroval, pokud nechce cíleně opakovanou přítomnost na jednom webu.
 
 Fáze 4, provedení. Uživatel potvrdí každou akci zvlášť. V režimu A kliká sám. V režimu B volej `akceptuj_nabidku` (s poznámkou blogerovi, například konkrétní úhel článku nebo kotva, případně nižší cenou), `odloz_nabidku`, `odmitni_nabidku`, `blokuj_blog`; v režimu C odpovídající endpointy accept, defer, decline, block. Po každém přijetí vypiš zbývající kredit.
 
@@ -130,9 +130,11 @@ Fáze 4, provedení. Uživatel potvrdí každou akci zvlášť. V režimu A klik
 
 Použij, když bloger dodal článek (stav "ke schválení"). V režimu B obchody ve stavu ke_schvaleni najdeš přes `moje_obchody` se stavem ke_schvaleni a URL článku v `detail_obchodu`. Nejdřív načti `references/kontrola-clanku.md`.
 
-Fáze 1, kontrola. Otevři URL článku (pokud můžeš) nebo si nech vložit jeho text. Projdi kontrolní seznam: článek je na doméně objednaného webu, délka odpovídá objednaným NS (1 NS = 1 800 znaků), odkaz vede na správnou URL se správnou kotvou, značka je napsaná správně, obsah odpovídá zadání a typu článku, neobsahuje nepravdivé nebo zakázané tvrzení, je originální (formulář nabízí kontrolu originality), je přístupný z hlavní stránky nebo sekce webu.
+Fáze 1, měřitelné kontroly. Pokud můžeš spouštět skripty, spusť `scripts/kontrola_clanku.py` (bez závislostí, návod v hlavičce souboru): deterministicky ověří dostupnost článku, doménu, délku v NS, odkaz na cílovou URL, přesnou kotvu i zápis značky a vrátí zprávu, kterou převezmeš. Neodhaduj očima, co skript umí změřit. Bez možnosti spouštět skripty projdi tytéž body ručně z URL článku nebo vloženého textu: článek je na doméně objednaného webu, délka odpovídá objednaným NS (1 NS = 1 800 znaků), odkaz vede na správnou URL se správnou kotvou, značka je napsaná správně.
 
-Fáze 2, verdikt. Doporuč Proplatit, nebo Připomínku s konkrétním textem pro blogera (co změnit, ne obecné výtky). Malé nedostatky, které neškodí cíli, nemají brzdit proplacení; termín 4 dnů běží.
+Fáze 1b, obsahové kontroly (vždy ručně): obsah odpovídá zadání a typu článku, neobsahuje nepravdivé nebo zakázané tvrzení, je originální (formulář nabízí kontrolu originality), je přístupný z hlavní stránky nebo sekce webu.
+
+Fáze 2, verdikt. Doporuč Proplatit, nebo Připomínku s konkrétním textem pro blogera (co změnit, ne obecné výtky). Malé nedostatky, které neškodí cíli, nemají brzdit proplacení; lhůta na schválení běží (bezpečnostní pravidlo 5).
 
 Fáze 3, provedení. Po souhlasu uživatel proplatí nebo odešle připomínku. V režimu B `proplat_clanek` s id obchodu (nikdy `vse: true` bez toho, aby uživatel zkontroloval všechny články a výslovně to chtěl; hromadné proplacení přeskakuje obchody s otevřenou připomínkou) nebo `reklamuj_clanek` s textem; na odpověď blogera reaguj nástrojem `odpovez_na_reklamaci`, ne zprávou; v režimu C `POST /v1/deals/{id}/payout` nebo `POST /v1/deals/{id}/claim`. Po proplacení doporuč ohodnotit článek (1 až 5, `ohodnot_clanek`) a zapsat URL do evidence pro měření.
 
@@ -192,5 +194,9 @@ Načítej je podle scénáře, ne všechny najednou:
 5. `references/mereni-podle-cile.md`: základna, nástroje, postupy a časové horizonty pro tři cíle. Načti ve scénáři Plán (základna) a Měření.
 6. `references/api.md`: konektor PlaCla (MCP) a REST API pro inzerenta, nástroje, endpointy, stavy, webhooky, příklady volání. Načti v režimu B a C.
 7. `references/slovnicek.md`: vysvětlení pojmů jednou větou pro začátečníky. Načti, když uživatel narazí na neznámý pojem nebo se na něco zeptá.
+
+Čísla a pravidla služby (lhůty, minimální ceny, podmínky protinávrhu) jsou kanonicky v referenčních souborech, především v `references/sluzba-placla.md`; SKILL.md je opakuje jen tam, kde jsou potřeba bez načítání referencí (bezpečnostní pravidlo 5). Při aktualizaci měň referenční soubor, ne SKILL.md.
+
+Ve složce `scripts/` je `kontrola_clanku.py` pro deterministickou kontrolu dodaného článku (scénář Schválení); spouští se bez závislostí přes python3. Ve složce `evals/` jsou testovací zadání skillu a runner `run.py` (pro vývoj skillu, ne pro práci s uživatelem).
 
 Pro člověka je v kořeni skillu soubor `README.md` (instalace skillu, připojení konektoru, první kroky). Když uživatel neví, jak skill nebo konektor nastavit, odkaž ho na něj a proveď ho jeho kroky.
