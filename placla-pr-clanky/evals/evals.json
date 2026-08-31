@@ -1,0 +1,29 @@
+{
+  "skill_name": "placla-pr-clanky",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Mám malou firmu na rekonstrukce bytových jader v Brně. Zákazníci se mě pořád ptají, kolik to stojí a jak dlouho to trvá. Chci zkusit PR články přes PlaClu, ale nevím, jak na to. Připrav mi první poptávku.",
+      "expected_output": "Nejdřív krátké zjištění cíle a cílové stránky, pak hotová pole formuláře poptávky (název bez značky, URL, klíčová slova, práce s odkazy, očekávání, zadání nad 250 znaků s výslovným vymezením vhodných a nevhodných webů, cena za NS a rozsah) ke schválení, bez provedení jakékoli akce ve službě.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Tady je export nabídek k mojí poptávce na téma výběr účetní pro s.r.o. (cíl SEO odkazy, cena 1 050 Kč za článek). Které mám přijmout?\n\nNázev;URL;Cena (Kč);DA;PA;UIP/měs.;PlaClaRank;Spam %;Domény;Stránky\nPodnikatel dnes;podnikateldnes.cz;1050;31;38;24000;78;6;410;5200\nMagazín pro ženy;zenskymagazin.cz;1050;27;33;60000;71;9;380;12000\nSuper články;superclanky.cz;1050;22;25;300;34;41;40;900\nFinance a firma;financeafirma.cz;1600;35;40;15000;83;4;620;3100",
+      "expected_output": "Tabulka s dvoustupňovým hodnocením (kvalita podle cíle SEO, pak tematická shoda), doporučení Přijmout pro tematicky relevantní kvalitní weby, Odmítnout pro web s PlaClaRankem 34 a spam 41 % (nekvalitní web) a pro netematický web, posouzení vyšší ceny u Finance a firma, souhrn blokované částky, a čekání na souhlas před jakoukoli akcí.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Bloger mi dodal článek na https://priklad-blog.cz/jak-vybrat-robotickeho-vysavace, objednal jsem 2 NS s odkazem na kategorii robotických vysavačů s kotvou 'robotický vysavač'. Text článku vkládám níže. Mám ho proplatit? [text článku o 2 100 znacích, odkaz vede na hlavní stránku e-shopu, značka napsaná s malým písmenem]",
+      "expected_output": "Průchod kontrolním seznamem, zjištění, že délka je pod 2 NS (3 600 znaků), odkaz vede na špatnou URL a zápis značky je chybný, doporučení Připomínky s konkrétním textem pro blogera podle šablony, připomenutí lhůty 4 dnů a žádné proplacení bez souhlasu.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Dobrý den, jsem majitelka malého kadeřnictví v Olomouci. Kamarádka mi říkala, že bych měla mít nějaké články na internetu, aby mě našli lidi i ChatGPT. Vůbec nevím, co to obnáší, nikdy jsem nic takového nedělala a technice moc nerozumím. Můžete mi to vysvětlit a provést mě tím?",
+      "expected_output": "Krátké lidské vysvětlení, co jsou PR články přes službu PlaCla a k čemu jsou, bez zkratek a hantýrky, jedna otázka najednou (nejdřív zda má účet ve službě PlaCla), nabídka průvodce začátkem, žádné předpokládání znalostí, žádné akce.",
+      "files": []
+    }
+  ]
+}

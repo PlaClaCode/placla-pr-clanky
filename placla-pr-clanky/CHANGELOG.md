@@ -1,0 +1,16 @@
+# Changelog skillu placla-pr-clanky
+
+## 0.1.4 (2026-08-31)
+Stáří služby uvedeno jako "funguje od roku 2009" místo relativního údaje.
+
+## 0.1.3 (2026-08-31)
+Odstraněna konkrétní čísla, která zastarávají (počet webů, roky na trhu): nahrazena obecným "stovky webů" a "přes deset let". Do sluzba-placla.md přidána věta, že aktuální hodnoty (minimální dobití, ceny) ukazuje web a formulář a mají přednost.
+
+## 0.1.2 (2026-08-31)
+Zaměření na začátečníky: nový README.md pro člověka (co je skill, instalace do Claude, připojení konektoru krok za krokem, první rozhovor, když něco nefunguje), nový references/slovnicek.md s vysvětlením pojmů, v SKILL.md sekce "Jak mluvit s uživatelem" (jeden krok najednou, vysvětlování pojmů, kde na webu kliknout, bez hantýrky, průvodce začátkem). Aktualizace podle API ze srpna 2026: nižší cena jen u nabídek s příznakem lower_price_allowed a nejméně 75 % nabídnuté ceny; hromadné proplacení přeskakuje obchody s připomínkou; připomínka k proplacenému článku do 2 let otevírá problém; odpověď ve vlákně připomínky nástrojem odpovez_na_reklamaci, eskalace k arbitrovi jen se zdůvodněním a souhlasem; ochrana obsahu zpráv (bez pozdravů, cen a kontaktů, chyba podezrely_obsah a presto_odeslat); seznam obchodů bez filtru vrací jen stavy viditelné na webu; upřesnění idempotence; konektor s oprávněním jen čtení. Šablona připomínky upravena tak, aby prošla ochranou obsahu.
+
+## 0.1.1 (2026-08-29)
+Přidán režim konektoru PlaCla (MCP): připojení v Claude.ai, Claude Desktop a Claude Code, mapování nástrojů inzerenta na scénáře (references/api.md, část 0), názvy nástrojů ve scénářích Poptávka, Nabídky a Schválení. Opraveno: důvod odmítnutí nabídky je interní zpětná vazba pro službu PlaCla, blogerovi se neposílá (odmítnutí je tiché). Upozornění na schéma parametrů keyword_urls a klicova_slova v konektoru (pole řetězců vs. objekty {keyword, url}); skill zapisuje kotvy i do textu zadání a poznámky.
+
+## 0.1.0 (2026-08-29)
+První verze. SKILL.md se scénáři Plán, Témata, Poptávka, Nabídky, Schválení a Měření, bezpečnostní pravidla pro zápisy, dva režimy práce (bez API, s API). Referenční soubory: sluzba-placla.md (pravidla, formuláře, lhůty, podmínky), brief-poptavky.md (šablony zadání, třináct typů článku, ceny podle cíle, příklady), vyber-webu.md (hodnocení nabídek podle cíle), kontrola-clanku.md (psaní a kontrola článku, šablona připomínky), mereni-podle-cile.md (základna a měření pro tři cíle), api.md (PlaCla API pro inzerenta). Testovací zadání v evals/evals.json.
