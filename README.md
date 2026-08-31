@@ -6,7 +6,7 @@ Asistent se skillem umí: najít témata článků v otázkách zákazníků, p�
 
 ## Stažení a instalace
 
-**Claude na claude.ai / v aplikaci:** stáhněte [placla-pr-clanky-0.1.5.zip](dist/placla-pr-clanky-0.1.5.zip) a nahrajte ho v Nastavení → Přizpůsobit → Skills. Podrobný postup krok za krokem je v [placla-pr-clanky/README.md](placla-pr-clanky/README.md).
+**Claude na claude.ai / v aplikaci:** stáhněte [placla-pr-clanky.zip](dist/placla-pr-clanky.zip) a nahrajte ho v Nastavení → Přizpůsobit → Skills. Podrobný postup krok za krokem je v [placla-pr-clanky/README.md](placla-pr-clanky/README.md).
 
 **Claude Code:** rozbalte složku `placla-pr-clanky` do `~/.claude/skills/` (skill všude) nebo do `.claude/skills/` v projektu (jen pro daný projekt).
 
@@ -32,4 +32,4 @@ Skill funguje i bez připojení k účtu, ale nejlépe s konektorem PlaCla: `htt
 
 ## Verze a zpětná vazba
 
-Aktuální verze: **0.1.5** (viz [CHANGELOG](placla-pr-clanky/CHANGELOG.md)). Připomínky a náměty posílejte na info@placla.cz nebo založte issue zde na GitHubu.
+Aktuální verze: **0.1.6** (viz [CHANGELOG](placla-pr-clanky/CHANGELOG.md)). Připomínky a náměty posílejte na info@placla.cz nebo založte issue zde na GitHubu.

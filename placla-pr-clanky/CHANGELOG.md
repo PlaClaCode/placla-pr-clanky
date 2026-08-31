@@ -1,5 +1,8 @@
 # Changelog skillu placla-pr-clanky
 
+## 0.1.6 (2026-08-31)
+Do výčtu nástrojů konektoru v sekci Tři režimy práce doplněn `odpovez_na_reklamaci` (scénář Schválení ho používal, ve výčtu chyběl). Návod na instalaci v README a soubory v `dist/` už nenesou číslo verze v názvu (`placla-pr-clanky.zip`, `placla-pr-clanky.skill`), aby odkazy a postup platily pro každou verzi; verze se čte z tohoto changelogu.
+
 ## 0.1.5 (2026-08-31)
 Deterministická kontrola článku: nový `scripts/kontrola_clanku.py` (dostupnost, doména, délka v NS, odkazy, kotvy, zápis značky; bez závislostí) a rozdělení scénáře Schválení na měřitelné a obsahové kontroly. Evals povýšeny z ukázek na testy: každé zadání má ověřitelná očekávání (expectations), přidán runner `evals/run.py` nad Claude Code CLI, nové případy pro kontrolu článku se skriptem (s testovacím souborem `evals/files/clanek-ukazka.html`) a pro odmítnutí paušálního souhlasu dopředu. Odstraněna duplicita čísel mezi SKILL.md a referenčními soubory: lhůty, minimální ceny a podmínky protinávrhu jsou kanonicky v referencích, SKILL.md je uvádí jen v bezpečnostním pravidle 5; přidána zásada, kde se čísla udržují. Do repozitáře přidána licence MIT.
 

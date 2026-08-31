@@ -36,7 +36,7 @@ Založit nebo zveřejnit poptávku, přijmout nabídku webu (tím se z vašeho k
 Claude na claude.ai nebo v aplikaci Claude:
 1. Přihlaste se na claude.ai. Vlevo dole klikněte na své jméno nebo iniciály a otevřete Nastavení (Settings).
 2. V části Možnosti (Capabilities) zapněte "Code execution and file creation" (spouštění kódu a tvorba souborů). Bez toho skilly nefungují.
-3. Otevřete část Přizpůsobit (Customize) a v ní Skills. Klikněte na nahrání skillu a vyberte soubor placla-pr-clanky-0.1.4.zip (číslo verze se může lišit). Skill se objeví v seznamu; zkontrolujte, že je zapnutý.
+3. Otevřete část Přizpůsobit (Customize) a v ní Skills. Klikněte na nahrání skillu a vyberte stažený soubor placla-pr-clanky.zip. Skill se objeví v seznamu; zkontrolujte, že je zapnutý.
 4. Používáte-li Claude v týmové nebo firemní verzi, může skilly spravovat správce vaší organizace. Požádejte ho o nahrání.
 
 Názvy položek v nastavení se mohou podle verze aplikace mírně lišit. Aktuální postup najdete v nápovědě Anthropic na support.claude.com (článek "Use skills in Claude").
