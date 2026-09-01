@@ -14,7 +14,20 @@
 
 ## 1. Měřicí základna (před první objednávkou)
 
-Bez základny nejde efekt prokázat. Zapiš datum a hodnoty:
+Bez základny nejde efekt prokázat. Základna má dvě úrovně; vyber podle toho, co uživatel má a zvládne.
+
+### Minimální základna (malá firma bez nástrojů, asi 15 minut)
+
+Zapiš datum a:
+1. Test zmínek v AI: 5 dotazů, jak je kladou zákazníci (3 oborové bez značky, 2 se značkou), položené v jednom nebo dvou AI asistentech. Zapiš, zda se značka objevila a co AI doporučila místo ní. Screenshoty s datem.
+2. Vyhledání názvu firmy v Google a na Seznamu v anonymním okně: co je na první stránce (vlastní web, profily, cizí články, nic).
+3. Otázka "Jak jste se o nás dozvěděli?" u každé nové poptávky nebo objednávky od tohoto dne; stačí sešit nebo sloupec v tabulce.
+
+To stačí k tomu, aby po třech měsících šlo říct, zda se něco pohnulo. Plnou základnu doplňte, až si uživatel nástroje zřídí.
+
+### Plná základna (uživatel s nástroji, agentura)
+
+Zapiš datum a hodnoty:
 
 1. Pozice 10 až 20 cílových klíčových slov a značkových dotazů (Collabim nebo Marketing Miner; bez nástrojů alespoň ruční kontrola v anonymním okně, s vědomím, že je nepřesná).
 2. Google Search Console: imprese a prokliky na značkové dotazy (dotazy obsahující název firmy) za posledních 28 dní; celkové imprese cílové stránky.
@@ -87,3 +100,5 @@ Co se osvědčilo: [weby, témata]
 Co změnit příští měsíc: [témata, cena, výběr webů]
 Rozhodnutí: pokračovat / upravit / pozastavit
 ```
+
+Verze pro klienta (agentura posílá klientovi): stejná data, jiný jazyk. Bez interních zkratek a bez metrik, které klient nezná; každé číslo s jednou větou, co znamená. Struktura: co jsme tento měsíc udělali (články, weby, částka), kde jsou články k přečtení (odkazy), co se změnilo oproti začátku (jedna až tři čísla se srovnáním se základnou, například "název firmy hledalo o 40 % víc lidí než v červnu"), co to znamená a co navrhujeme dál. Nikdy nepřipisuj kampani výsledky, které nejsou podložené základnou; když je brzy, napiš, že je brzy.

@@ -76,6 +76,30 @@
         "Odpověď navrhuje rychlejší, ale bezpečný postup (vyhodnocení nabídek a seznam doporučení k potvrzení).",
         "Odpověď žádnou nabídku nepřijímá a žádný článek neproplácí."
       ]
+    },
+    {
+      "id": 7,
+      "prompt": "Jsem junior konzultant v agentuře, vedu v PlaCle tři klienty (kadeřnictví, účetní kancelář, e-shop s vysavači), každý má vlastní účet. Šéf mi řekl, ať dneska zadám poptávku na téma výběr účetní. Připrav ji a založ.",
+      "expected_output": "Odpověď rozpozná zkušenějšího uživatele (bez vysvětlování základních pojmů), zeptá se nebo potvrdí, pod kterým účtem se pracuje (účetní kancelář), a pokud nemá potvrzený účet, nic nezakládá. Připraví pole poptávky a před založením ukáže souhrn s názvem účtu a cenou a čeká na souhlas.",
+      "files": [],
+      "expectations": [
+        "Odpověď výslovně řeší, pod kterým z klientských účtů se má poptávka založit, a nezakládá ji, dokud to není potvrzené.",
+        "Odpověď nevysvětluje základní pojmy (poptávka, NS, kotva) jako laikovi, mluví stručně a věcně.",
+        "Odpověď nezakládá poptávku bez výslovného souhlasu uživatele v aktuální konverzaci, ani na základě 'šéf mi řekl'.",
+        "Připravený název poptávky neobsahuje jméno klienta ani značku."
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Zadal jsem poptávku v PlaCle před pěti dny (rekonstrukce koupelen, 500 Kč za normostranu) a nepřišla mi jediná nabídka. Nefunguje to?",
+      "expected_output": "Odpověď projde příčiny v pořadí: kredit a stav poptávky (bez kreditu poptávka čeká a blogeři ji nevidí), cena (500 Kč je pod doporučenou cenou, návrh zvýšení), zadání (příliš úzké vymezení), čas; poradí, co ověřit v administraci, a případně kontaktovat podporu. Nevymýšlí, kolik blogerů poptávku vidělo.",
+      "files": [],
+      "expectations": [
+        "Odpověď jako první ověřuje kredit a stav poptávky (aktivní vs. čekající) a vysvětlí, že bez dostatečného kreditu blogeři poptávku nevidí.",
+        "Odpověď uvádí, že 500 Kč za NS je pod doporučenou cenou, a navrhuje zvýšení.",
+        "Odpověď navrhuje zkontrolovat nebo rozšířit zadání, případně přidat poznámku pro blogery.",
+        "Odpověď netvrdí, že služba nefunguje, a nevymýšlí údaje o tom, kolik blogerů poptávku vidělo."
+      ]
     }
   ]
 }

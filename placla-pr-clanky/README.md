@@ -33,7 +33,7 @@ Založit nebo zveřejnit poptávku, přijmout nabídku webu (tím se z vašeho k
 
 ## Jak skill nahrát do Claude
 
-Claude na claude.ai nebo v aplikaci Claude:
+Claude na claude.ai nebo v aplikaci Claude (skilly jsou dostupné v placených tarifech Claude; v bezplatné verzi nahrání skillu nenajdete):
 1. Přihlaste se na claude.ai. Vlevo dole klikněte na své jméno nebo iniciály a otevřete Nastavení (Settings).
 2. V části Možnosti (Capabilities) zapněte "Code execution and file creation" (spouštění kódu a tvorba souborů). Bez toho skilly nefungují.
 3. Otevřete část Přizpůsobit (Customize) a v ní Skills. Klikněte na nahrání skillu a vyberte stažený soubor placla-pr-clanky.zip. Skill se objeví v seznamu; zkontrolujte, že je zapnutý.
@@ -47,7 +47,7 @@ Jiní AI asistenti: formát skillu je otevřený standard (Agent Skills) a někt
 
 ## Jak připojit službu PlaCla k asistentovi (konektor)
 
-Konektor je spojení mezi asistentem a vaším účtem ve službě PlaCla. Díky němu asistent vidí vaše poptávky a nabídky a může za vás, po vašem souhlasu, provádět kroky přímo, bez kopírování. Připojení není nutné, skill funguje i bez něj (pak klikáte ve službě PlaCla sami a asistent připravuje texty a doporučení).
+Konektor je spojení mezi asistentem a vaším účtem ve službě PlaCla. Díky němu asistent vidí vaše poptávky a nabídky a může za vás, po vašem souhlasu, provádět kroky přímo, bez kopírování. Připojení není nutné, skill funguje i bez něj (pak klikáte ve službě PlaCla sami a asistent připravuje texty a doporučení). Jeden konektor je vždy spojený s jedním účtem PlaCly; agentura, která vede klienty na oddělených účtech, buď připojí konektor pro každého klienta zvlášť, nebo pro ně pracuje bez konektoru. Asistent vám před každou akcí řekne, pod kterým účtem pracuje.
 
 Postup v Claude (claude.ai i aplikace):
 1. V Nastavení otevřete Konektory (Connectors) a zvolte přidat vlastní konektor (Add custom connector).
@@ -65,7 +65,7 @@ Pro programátory: stejný konektor jde přidat i do Claude Code příkazem uved
 
 Napište mu například: "Chci začít s PR články přes službu PlaCla. Nikdy jsem to nedělal, proveď mě od začátku."
 
-Asistent se vás zeptá na několik věcí (co děláte, kdo jsou vaši zákazníci, na co se vás ptají, kam mají články odkazovat, jaký je hlavní cíl) a pak navrhne první kroky. Odpovídejte vlastními slovy, nemusíte nic formulovat "správně". Při prvním použití vám nabídne vyplnění krátkého profilu firmy, který si uloží, aby se příště neptal znovu.
+Asistent se vás zeptá na několik věcí (co děláte, kdo jsou vaši zákazníci, na co se vás ptají, kam mají články odkazovat, jaký je hlavní cíl) a pak navrhne první kroky. Odpovídejte vlastními slovy, nemusíte nic formulovat "správně". Při prvním použití vám nabídne vyplnění krátkého profilu firmy. Na claude.ai vám ho vypíše hotový; vložte ho do pokynů Projektu (Projects), nebo ho příště zkopírujte na začátek rozhovoru, jinak se asistent bude ptát znovu. V Claude Code si ho asistent uloží do souboru sám.
 
 ## Jak to celé probíhá
 

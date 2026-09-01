@@ -1,5 +1,8 @@
 # Changelog skillu placla-pr-clanky
 
+## 0.3.0 (2026-09-01)
+Použitelnost pro laiky a agentury. Nový scénář Ticho po poptávce (nepřicházejí nabídky: kredit, cena, zadání, čas, podpora). Orientace v procesu: asistent na začátku ukáže pět kroků a průběžně říká, kde uživatel je. Výchozí cíl pro začátečníka s malým webem: zmínky o značce. Kontrola kreditu před založením poptávky (bez kreditu poptávka čeká). Minimální měřicí základna pro malou firmu (15 minut) vedle plné základny. Důsledek zmeškané lhůty na schválení (článek se zpravidla proplatí) a časová očekávání po přijetí nabídek v režimu bez konektoru. Přizpůsobení hloubky vysvětlování zkušenému uživateli. Nové bezpečnostní pravidlo 9: před každým zápisem uvést účet, pod kterým se pracuje; agentura má profil per klient a konektor per účet. Profil inzerenta: realistické uložení podle prostředí (Projekt na claude.ai, soubor v Claude Code), nové položky účet a úroveň zkušeností. Tlačítko Kopírovat do schránky u nabídek, zohlednění zprávy blogera u nabídky. Verze reportu pro klienta. README: skilly jen v placených tarifech, opravený slib o ukládání profilu, konektor a agentury. Evals 7 (agentura, více účtů) a 8 (žádné nabídky).
+
 ## 0.2.0 (2026-08-31)
 Nový `references/integrace.md`: související nástroje (Search Console, GA4, Collabim, Marketing Miner, Semrush, Monitora a další) podle scénářů. Dvojí role: použít nástroj, když je připojený (konektor, API klíč v prostředí, nebo ruční export), a nabídnout uživateli, že nástroj existuje, ve chvíli, kdy by jeho data změnila odpověď. Zásady nabízení: zdarma před placenými, jednou a dost, vždy i cesta bez nástroje, žádné tlačení do útraty; výsledek nabídky se zapisuje do profilu inzerenta. Odkazy ze scénářů Témata a Měření a ze seznamu referenčních souborů.
 
