@@ -5,7 +5,7 @@ Výstup scénáře Poptávka je sada textů, které uživatel zkopíruje do pol�
 ## Obsah
 
 1. Pravidla pro jednotlivá pole
-2. Třináct typů článku a jejich šablonové věty
+2. Třináct typů článku a jejich věty do zadání
 3. Struktura podrobného zadání
 4. Cena a rozsah podle cíle
 5. Příklady zadání podle oborů
@@ -14,9 +14,9 @@ Výstup scénáře Poptávka je sada textů, které uživatel zkopíruje do pol�
 ## 1. Pravidla pro jednotlivá pole
 
 Téma článku (název poptávky)
-1. Bez názvu firmy, značky, produktu a bez URL. Blogeři název vidí ve veřejném seznamu.
+1. Bez názvu firmy, značky, produktu a bez URL. Pod tímto názvem vidí poptávku všichni blogeři ve svém seznamu poptávek.
 2. Formuluj jako téma pro čtenáře, ideálně jako budoucí titulek nebo otázku: "Kolik stojí kuchyň na míru v roce 2026", "Jak vybrat účetní pro s.r.o.".
-3. Do 80 znaků, bez superlativů.
+3. Stručně (doporučení do 80 znaků, služba délku neomezuje), bez superlativů.
 
 URL webu nebo služby
 1. Cílová stránka podle cíle: pro SEO odkazy a konverze konkrétní podstránka (služba, produkt, kategorie, kvalitní článek), pro zmínky o značce může být hlavní stránka.
@@ -27,34 +27,35 @@ Klíčová slova
 2. Volte informační dotazy s dlouhým ocasem, na které se dá napsat užitečný článek, ne "koupit X".
 3. Pokud má uživatel data z Marketing Mineru, Collabimu nebo Search Console, použijte je; jinak vycházejte z otázek zákazníků a našeptávačů a označte, že hledanost není ověřená.
 
-Práce s odkazy
-1. Doporučená volba pro většinu poptávek: klíčová slova se skloňováním. Přirozený text, kotva zapadne do věty.
+Práce s odkazy (ve formuláři oddíl Detailní zadání odkazů a klíčových slov)
+1. Doporučená volba pro většinu poptávek: klíčová slova se skloňováním (Bloger může klíčová slova libovolně skloňovat). Přirozený text, kotva zapadne do věty.
 2. Přesná klíčová slova bez skloňování jen tehdy, když na tom SEO strategie stojí, a pak s mírou (ne v každém článku stejná přesná kotva).
 3. Doplním ke každému článku zvlášť: pro kampaně, kde každý web dostane jinou kotvu nebo jinou cílovou URL. Kotvy se pak zadávají při přijetí nabídky.
 4. Na uvážení blogera: pro cíl zmínky o značce, kde záleží na značce v textu víc než na kotvě.
 5. Žádné odkazy: výjimečně, například u čistě informačních článků k budování entity.
-6. Páry klíčové slovo a URL: kotva má odpovídat obsahu cílové stránky. Střídej značkovou kotvu (název firmy), obecnou (například "více informací zde") a klíčovou. Maximálně tři páry.
+6. Páry klíčové slovo a URL (zadávají se jen u voleb přesně a se skloňováním): kotva má odpovídat obsahu cílové stránky. Střídej značkovou kotvu (název firmy), obecnou (například "více informací zde") a klíčovou. Služba počet párů neomezuje, doporučení je nejvýš tři. Kotvy a adresy patří sem, ne do textu zadání: jen z párů je bloger uvidí v zadání a služba podle nich článek zkontroluje.
 
 Očekávání (cíl)
-1. Zlepšení ve vyhledávačích (SEO odkazy): důraz na relevanci webu, odkaz v kontextu, klíčové slovo v textu.
-2. Zvýšení počtu zmínek o značce: důraz na správný zápis názvu značky několikrát v textu a na spojení značky s tématem; ideální pro viditelnost v AI asistentech.
-3. Reálné návštěvníky a konverze: důraz na publikum webu, konkrétní nabídku a odkaz vysoko v textu.
-4. Něco jiného: popište v zadání.
+1. Zlepšení ve vyhledávačích (SEO, odkazy): důraz na relevanci webu, odkaz v kontextu, klíčové slovo v textu.
+2. Dostat se do odpovědí AI (ChatGPT, Gemini, Perplexity): důraz na konkrétní fakta, čísla a strukturu, které se dají citovat, a na spojení značky s tématem na více důvěryhodných webech.
+3. Zvýšení počtu zmínek o značce: důraz na správný zápis názvu značky několikrát v textu a na spojení značky s tématem.
+4. Reálné návštěvníky a konverze: důraz na publikum webu, konkrétní nabídku a odkaz vysoko v textu.
+5. Něco jiného: popište v zadání.
 
 Podrobné zadání
-1. Minimum je 250 znaků (u druhu Pouze publikace 150), doporučená délka 600 až 900 znaků. Delší zadání zvyšuje kvalitu článku, ale bloger ho musí přečíst; nad 1 500 znaků přidávejte spíše přílohu.
+1. Minimum je 250 znaků (u druhu Pouze publikace 150), doporučená délka 600 až 900 znaků. Delší zadání zvyšuje kvalitu článku, ale bloger ho musí přečíst; rozsáhlé podklady patří do přílohy. Přílohu ale bloger uvidí až po přijetí nabídky, takže vše, podle čeho se rozhoduje, zda nabídnout, musí být v zadání.
 2. Struktura viz část 3.
 3. Zadání je jediný filtr tematické relevance. Napište výslovně, pro jaký web a publikum je poptávka určená a pro jaký ne.
 
 Příloha
-1. Logo, fotky produktu, podklady v docx. Jeden soubor; více podkladů zabalte do docx.
+1. Logo, fotky produktu, podklady v docx. Jeden soubor JPG, PNG nebo DOCX do 2 MB; více podkladů zabalte do docx.
 
 Cena a rozsah
-1. Viz část 4. Cena se zadává za 1 NS, celková cena je cena krát rozsah. Minimum 450 Kč za NS, doporučeno 800 Kč, VIP od 1 200 Kč.
+1. Viz část 4. Cena se počítá za 1 NS a násobí rozsahem. Minimum 450 Kč za NS, doporučeno 800 Kč, VIP od 1 200 Kč. Pozor na pole Vaše nabídnutá cena: po volbě rozsahu v něm formulář ukazuje celkovou cenu článku (cena za NS krát rozsah) a ručně vepsané číslo bere jako celkovou cenu. Uživateli proto vždy řekni obě čísla, cenu za NS i celkovou cenu, a do pole patří ta celková; totéž platí pro `price` v konektoru a API. U druhu Pouze publikace je cena za celý článek bez rozsahu (minimum ukáže formulář), u Napsání redakcí je pevná podle rozsahu.
 
-## 2. Třináct typů článku a jejich šablonové věty
+## 2. Třináct typů článku a jejich věty do zadání
 
-Formulář nabízí tyto typy; každý má větu, kterou průvodce vkládá do zadání. Používej stejné formulace, blogeři je znají.
+Typy jsou pomůcka tohoto skillu, formulář služby je nenabízí. Průvodce zadáním ve formuláři má jen tři formy (Poradit, Informovat, Porovnat) a tři možnosti, kolik místa značka v článku dostane (jen zmínka, odstavec nebo doporučení v závěru, celý článek o nás). Větu k typu vlož do textu zadání, aby bloger věděl, jaký útvar se čeká.
 
 1. Odborný článek: "Článek pojmout jako odborný text, kde autor řeší konkrétní problematiku a radí čtenáři z pozice experta. Službu nebo produkt zapojit jako součást řešení."
 2. Návod / How-to: "Článek pojmout jako praktický návod. Autor krok za krokem provede čtenáře řešením problému. Službu nebo produkt zapojit jako doporučené řešení."
@@ -78,23 +79,23 @@ Mapování témat z otázek zákazníků na typy:
 5. Nejlepší v oboru: Výběr / žebříček, Tematický článek.
 6. Novinka ve firmě: Tisková zpráva, Trendy a aktuality.
 
-Mapování cíle na typy (doporučení formuláře): pro SEO odkazy Tematický článek a Představení produktu; pro zmínky o značce Na co si dát pozor, Trendy a aktuality, Odborný článek, Rozhovor; pro návštěvníky a konverze Tematický článek, Rady a tipy, Odborný článek, Rozhovor. Pro citovatelnost v AI asistentech se osvědčují typy s konkrétními čísly a strukturou: Odborný článek, Průvodce výběrem, Na co si dát pozor, Rady a tipy.
+Mapování cíle na typy (doporučení): pro SEO odkazy Tematický článek a Představení produktu; pro zmínky o značce Na co si dát pozor, Trendy a aktuality, Odborný článek, Rozhovor; pro návštěvníky a konverze Tematický článek, Rady a tipy, Odborný článek, Rozhovor. Pro citovatelnost v AI asistentech se osvědčují typy s konkrétními čísly a strukturou: Odborný článek, Průvodce výběrem, Na co si dát pozor, Rady a tipy.
 
-Tóny: pozitivní a optimistický, věcný a objektivní, odborný a seriózní, přátelský a konverzační. Pro rozhodovací témata (cena, srovnání) volte věcný nebo odborný tón; superlativy snižují důvěryhodnost u čtenářů i u AI.
+Tóny v průvodci formuláře jsou tři: pozitivní a přívětivý, věcný a objektivní, odborný a seriózní. Pro rozhodovací témata (cena, srovnání) volte věcný nebo odborný tón; superlativy snižují důvěryhodnost u čtenářů i u AI.
 
 ## 3. Struktura podrobného zadání
 
 Piš v tomto pořadí, každý bod jako krátký odstavec nebo řádek:
 
-1. Cíl poptávky jednou větou (formulář ho vkládá sám: "Hlavním cílem poptávky je zlepšení pozic ve vyhledávačích prostřednictvím kvalitních zpětných odkazů." / "... zvýšení počtu zmínek o značce a budování povědomí na internetu." / "... přivést reálné návštěvníky a získat nové zákazníky.").
-2. Co má článek čtenáři dát (poradit, ukázat, porovnat, informovat) a pro koho je (konkrétní čtenář: majitel bytu v paneláku, jednatel malé s.r.o., rodič školáka).
+1. Cíl poptávky jednou větou (formulář ji sám nevkládá, cíl se jinak vybírá jen v poli Očekávání): například "Hlavním cílem poptávky je zlepšení pozic ve vyhledávačích prostřednictvím kvalitních zpětných odkazů." / "... aby se značka objevovala v odpovědích AI asistentů." / "... zvýšení počtu zmínek o značce a budování povědomí na internetu." / "... přivést reálné návštěvníky a získat nové zákazníky.".
+2. Co má článek čtenáři dát (poradit, informovat, porovnat) a pro koho je (konkrétní čtenář: majitel bytu v paneláku, jednatel malé s.r.o., rodič školáka).
 3. Typ článku (věta z části 2).
 4. Tón.
 5. Obsahové body: 3 až 6 konkrétních věcí, které má článek obsahovat (čísla, kroky, kritéria, otázky). Přidejte 1 až 2 fakta nebo čísla z vlastní praxe, která může bloger použít a citovat s uvedením zdroje (název firmy). Právě tyto věty se v článku stanou tím, co lidé i AI citují.
-6. Značka a odkaz: jak přesně psát název značky, kde v článku se má objevit (doporučení: v první třetině textu a v závěru), kam vede odkaz a jaká kotva (pokud není v párech).
+6. Značka a odkaz: jak přesně psát název značky, kde v článku se má objevit (doporučení: v první třetině textu a v závěru). Kotvy a adresy do zadání nepiš, patří do párů (viz Práce s odkazy); adresy v textu zadání služba blogerům před přijetím nabídky skrývá.
 7. Pro jaký web a publikum je poptávka určená a pro jaký ne: "Vhodné pro weby o bydlení, rekonstrukcích, DIY a magazíny pro majitele nemovitostí. Nevhodné pro weby o financích, zdraví nebo obecné zpravodajství bez rubriky bydlení."
 8. Čemu se vyhnout: superlativy, srovnávání s konkrétní konkurencí, sliby výsledků, regulovaná tvrzení, první osoba za firmu.
-9. Praktické: fotky v příloze, kontakt pro doplňující otázky přes komunikaci ve službě PlaCla.
+9. Praktické: fotky v příloze, doplňující otázky přes komunikaci ve službě PlaCla.
 
 Kontrola před odevzdáním: víc než 250 znaků, žádná značka v názvu poptávky (v zadání ano), cíl odpovídá volbě Očekávání, cílová URL odpovídá kotvám.
 
@@ -103,11 +104,11 @@ Kontrola před odevzdáním: víc než 250 znaků, žádná značka v názvu pop
 Cena za NS je signál pro weby: vyšší nabídnutá cena přitahuje kvalitnější a větší weby, nižší jen menší blogy. Weby mohou nabídnout i víc.
 
 1. Zlepšení ve vyhledávačích (SEO odkazy): rozsah 1 až 1,5 NS, cena 600 až 900 Kč za NS. Hodnota je v relevanci a odkazovém profilu webu, ne v délce textu. Pro silné weby (DA 30+, Zlatý verdikt) počítejte s nabídkami nad 1 000 Kč.
-2. Zvýšení počtu zmínek o značce: rozsah 1,5 až 2 NS, cena 700 až 1 000 Kč za NS. Delší, konkrétní a strukturovaný text se lépe cituje; důležitý je počet různých webů, takže raději více článků za střední cenu než jeden drahý.
-3. Reálné návštěvníci a konverze: rozsah 1,5 až 2,5 NS, cena 800 až 1 200 Kč za NS. Platíte za publikum; weby s reálnou návštěvností mají vyšší ceny. Zvažte VIP, pokud cílíte na konkrétní typ média.
+2. Zvýšení počtu zmínek o značce a Dostat se do odpovědí AI: rozsah 1,5 až 2 NS, cena 700 až 1 000 Kč za NS. Delší, konkrétní a strukturovaný text se lépe cituje; důležitý je počet různých webů, takže raději více článků za střední cenu než jeden drahý.
+3. Reálné návštěvníky a konverze: rozsah 1,5 až 3 NS, cena 800 až 1 200 Kč za NS. Platíte za publikum; weby s reálnou návštěvností mají vyšší ceny. Zvažte VIP, pokud cílíte na konkrétní typ média.
 4. Test první kampaně: 3 až 5 článků, doporučená cena 800 Kč za NS, rozsah 1,5 NS, tedy zhruba 1 200 Kč za článek plus rezerva 20 % na vyšší nabídky.
 
-Rozsah nad 2,5 NS zadávejte jen s jasným důvodem (rozsáhlý průvodce, rozhovor). Minimální délka 1 800 znaků je smluvní, bloger ji musí dodržet.
+Formulář nabízí rozsah 1, 1,5, 2, 3 nebo 5 NS. Rozsah 3 a 5 NS zadávejte jen s jasným důvodem (rozsáhlý průvodce, rozhovor). Minimální délka 1 800 znaků je smluvní, bloger ji musí dodržet.
 
 ## 5. Příklady zadání podle oborů
 
@@ -140,7 +141,7 @@ URL: https://www.priklad.cz/roboticke-vysavace
 Klíčová slova: jak vybrat robotický vysavač, robotický vysavač do 10 000 Kč, robotický vysavač s mopem
 Práce s odkazy: klíčová slova se skloňováním; páry "robotický vysavač" a URL kategorie, "Priklad" a hlavní stránka
 Očekávání: Reálné návštěvníky a konverze
-Podrobné zadání: Hlavním cílem poptávky je přivést reálné návštěvníky a získat nové zákazníky. Článek má porovnat možnosti pro čtenáře, který řeší úklid v bytě 50 až 90 m2 a rozhoduje se podle rozpočtu. Článek formou průvodce výběrem. Porovnat kritéria a parametry. Náš e-shop je představen jako doporučená volba. Tón přátelský a konverzační. Obsah: čtyři kritéria (výdrž baterie, navigace, mopování, hlučnost), tři cenová pásma s tím, co v každém dostanete, checklist před nákupem. Odkaz na kategorii v první třetině textu u pásma do 10 000 Kč. Kód PRIKLAD10 se slevou 10 % může bloger uvést v závěru. Vhodné pro weby o bydlení, technice a rodinné magazíny. Nevhodné pro B2B a odborné weby mimo domácnost. Bez srovnávání konkrétních konkurenčních e-shopů.
+Podrobné zadání: Hlavním cílem poptávky je přivést reálné návštěvníky a získat nové zákazníky. Článek má porovnat možnosti pro čtenáře, který řeší úklid v bytě 50 až 90 m2 a rozhoduje se podle rozpočtu. Článek formou průvodce výběrem. Porovnat kritéria a parametry. Náš e-shop je představen jako doporučená volba. Tón pozitivní a přívětivý. Obsah: čtyři kritéria (výdrž baterie, navigace, mopování, hlučnost), tři cenová pásma s tím, co v každém dostanete, checklist před nákupem. Odkaz na kategorii v první třetině textu u pásma do 10 000 Kč. Kód PRIKLAD10 se slevou 10 % může bloger uvést v závěru. Vhodné pro weby o bydlení, technice a rodinné magazíny. Nevhodné pro B2B a odborné weby mimo domácnost. Bez srovnávání konkrétních konkurenčních e-shopů.
 Cena: 900 Kč za NS, rozsah 2 NS
 
 ### Zdraví, dentální hygiena (cíl: zmínky o značce)
@@ -152,6 +153,6 @@ Poznámka k zadání: u zdravotních témat vždy do "čemu se vyhnout" doplnit 
 
 ## 6. Zadání pro druh Pouze publikace a Napsání redakcí
 
-Pouze publikace: zadání (min. 150 znaků) říká blogerovi, o čem článek je, jaké má publikum, do jaké rubriky patří, kolik má znaků a kolik odkazů, a co se od webu čeká (umístění beze změn, obrázky přiložené). Text článku připrav podle `references/kontrola-clanku.md`, pro každý web unikátní. Text se vkládá při přijetí nabídky.
+Pouze publikace: zadání (min. 150 znaků) říká blogerovi, o čem článek je, jaké má publikum, do jaké rubriky patří, kolik má znaků a kolik odkazů, a co se od webu čeká (umístění beze změn, obrázky přiložené). Text článku připrav podle `references/kontrola-clanku.md`, nejlépe pro každý web unikátní. Formulář nabízí dvě cesty: Unikátní pro každý web (text se vkládá až při přijetí každé nabídky), nebo Jeden pro jeden nebo víc webů (text se vloží už k poptávce, do editoru nebo jako dokument DOCX i s fotkami, a u každé objednávky ho lze ještě upravit).
 
 Napsání redakcí: stejná struktura zadání jako u druhu Standard, navíc kde bude článek publikován (redakce tomu přizpůsobí styl) a v jakém formátu text potřebujete.

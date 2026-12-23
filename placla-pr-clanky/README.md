@@ -71,7 +71,7 @@ Asistent se vás zeptá na několik věcí (co děláte, kdo jsou vaši zákazn�
 
 1. Poptávka. Asistent s vámi připraví zadání článku: téma, na jakou stránku má odkazovat, jaká slova jsou důležitá, jaký typ článku (návod, srovnání, rady), kolik nabízíte za normostranu (1 normostrana je 1 800 znaků, doporučená cena je 800 Kč). Poptávku vložíte do formuláře na placla.cz, nebo ji přes konektor založí asistent po vašem souhlasu.
 2. Kredit. Poptávka se rozjede, jakmile máte na účtu dostatečný kredit (nejméně 1 500 Kč bez DPH, platí se převodem nebo kartou). Kredit se z účtu odečítá až po tom, co článek schválíte.
-3. Nabídky. Weby, které mají o článek zájem, vám pošlou nabídky. U každé vidíte název a adresu webu, cenu, návštěvnost a známku kvality (PlaClaRank a verdikt Zlatý, Stříbrný, Bronzový, Neprošel sítem). Asistent vám pomůže vybrat: nejdřív kvalitu, potom zda web píše o vašem tématu pro vaše zákazníky. Přijetím nabídky se cena z kreditu zablokuje.
+3. Nabídky. Weby, které mají o článek zájem, vám pošlou nabídky. U každé vidíte název a adresu webu, cenu, návštěvnost a známku kvality (PlaClaRank a úroveň webu Zlatý, Stříbrný, Bronzový, Neprošel sítem). Asistent vám pomůže vybrat: nejdřív kvalitu, potom zda web píše o vašem tématu pro vaše zákazníky. Přijetím nabídky se cena z kreditu zablokuje.
 4. Článek. Web má 3 dny na napsání a zveřejnění. Pak máte 4 dny na kontrolu. Asistent článek projde a řekne, zda je vše v pořádku, nebo co má web opravit.
 5. Výsledky. Články působí postupně a dlouhodobě. Asistent vám poradí, co sledovat podle cíle (pozice ve vyhledávači, zmínky o značce, návštěvníci) a kdy je čas přidat další články.
 

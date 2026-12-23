@@ -10,27 +10,27 @@ Bloger, web, redakce webu: majitel webu nebo magazínu, na kterém článek vyjd
 
 PR článek, placený článek: článek o vašem tématu, který za peníze vyjde na cizím webu a zůstane tam nejméně dva roky. Ve službě PlaCla to neznamená "public relations", ale placený redakční článek.
 
-Poptávka: vaše zadání pro weby. Říká, o čem má článek být, kam má odkazovat a kolik za něj nabízíte. Poptávku vidí všechny weby ve službě.
+Poptávka: vaše zadání pro weby. Říká, o čem má článek být, kam má odkazovat a kolik za něj nabízíte. Běžnou poptávku vidí všechny weby ve službě, jakmile máte kredit aspoň na jeden článek; VIP poptávku jen weby, které vybere PlaCla.
 
 Nabídka: odpověď webu na vaši poptávku: "napíšeme a zveřejníme, za tuto cenu". Nabídek chodí víc, vy vybíráte.
 
-Objednávka (obchod): přijatá nabídka. Od té chvíle web píše článek a z vašeho kreditu je cena zablokovaná.
+Objednávka (obchod): přijatá nabídka. Od té chvíle web píše článek a z vašeho kreditu je cena zablokovaná. Přijetí je závazné, sami ho stornovat nemůžete.
 
 Kredit: peníze, které si předem nabijete na účet ve službě PlaCla (nejméně 1 500 Kč bez DPH). Z kreditu se platí články. Nevyužitý kredit vám služba na požádání vrátí.
 
-Blokace kreditu: když přijmete nabídku, cena článku se v kreditu "zamkne", aby byla jistá pro web. Odečte se až po tom, co článek schválíte. Když web článek nedodá, zámek se uvolní.
+Blokace kreditu: když přijmete nabídku, cena článku se v kreditu "zamkne", aby byla jistá pro web. Odečte se až po tom, co článek schválíte. Když web článek do termínu nedodá, objednávku posoudí správce PlaCly: buď ji stornuje a zámek se uvolní, nebo webu termín krátce prodlouží.
 
 Schválení (proplacení): váš souhlas s dodaným článkem. Tím se cena odečte z kreditu a web dostane odměnu. Je nevratné, proto se článek kontroluje před ním. Máte na to 4 dny.
 
-Připomínka (reklamace): zpráva webu, co má v článku opravit, než ho schválíte. Vede se jako vlákno; když se nedohodnete, rozhodne obsluha služby PlaCla (arbitráž).
+Připomínka (reklamace): zpráva webu, co má v článku opravit, než ho schválíte. Vede se jako vlákno; když se nedohodnete, rozhodne rozhodčí, kterým je provozovatel služby PlaCla (arbitráž).
 
-Normostrana (NS): jednotka délky textu, 1 800 znaků včetně mezer, zhruba 300 slov, asi půl strany A4. Cena se ve službě PlaCla zadává za jednu normostranu.
+Normostrana (NS): jednotka délky textu, 1 800 znaků včetně mezer, zhruba 300 slov, asi půl strany A4. Cena se ve službě PlaCla počítá za jednu normostranu a násobí rozsahem článku; formulář pak ukazuje celkovou cenu článku.
 
 Doplňkové služby: věci navíc, které web nabízí za příplatek, například rychlejší dodání nebo schválení textu před zveřejněním.
 
 VIP poptávka: dražší varianta, kde weby vybírá a oslovuje přímo služba PlaCla.
 
-Verdikt a PlaClaRank: známka kvality webu, kterou služba PlaCla počítá z toho, jak web vypadá pro vyhledávače (odkazy, spam, autorita). PlaClaRank je číslo 0 až 100, verdikt je slovní: Zlatý, Stříbrný, Bronzový, Neprošel sítem. Neříká, zda web píše o vašem tématu, to se posuzuje zvlášť.
+Úroveň webu (verdikt) a PlaClaRank: známka kvality webu, kterou služba PlaCla počítá z toho, jak web vypadá pro vyhledávače (odkazy, spam, autorita). PlaClaRank je číslo 0 až 100, úroveň webu je slovní: Zlatý (80 až 100), Stříbrný (60 až 79), Bronzový (40 až 59), Neprošel sítem (pod 40). Neříká, zda web píše o vašem tématu, to se posuzuje zvlášť.
 
 ## Vyhledávače, odkazy a AI
 

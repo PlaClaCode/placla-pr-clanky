@@ -32,4 +32,4 @@ Skill funguje i bez připojení k účtu, ale nejlépe s konektorem PlaCla: `htt
 
 ## Verze a zpětná vazba
 
-Aktuální verze: **0.3.0** (viz [CHANGELOG](placla-pr-clanky/CHANGELOG.md)). Připomínky a náměty posílejte na info@placla.cz nebo založte issue zde na GitHubu.
+Aktuální verze: **0.3.2** (viz [CHANGELOG](placla-pr-clanky/CHANGELOG.md)). Připomínky a náměty posílejte na info@placla.cz nebo založte issue zde na GitHubu.

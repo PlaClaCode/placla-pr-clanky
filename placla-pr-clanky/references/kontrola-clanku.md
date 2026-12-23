@@ -60,19 +60,19 @@ Projdi body v tomto pořadí. U každého uveď "v pořádku" nebo co konkrétn�
 
 1. Umístění: článek je na doméně objednaného webu, na vlastní unikátní URL, je veřejně přístupný a dohledatelný z hlavní stránky nebo ze sekce, na kterou hlavní stránka odkazuje (smluvní povinnost blogera).
 2. Rozsah: délka odpovídá objednaným NS (1 NS = 1 800 znaků; počítej text článku bez menu a patičky).
-3. Zadání: článek odpovídá typu (návod, srovnání, případová studie), tónu a obsahovým bodům ze zadání. Klíčová slova jsou v textu přirozeně.
+3. Zadání: článek odpovídá útvaru ze zadání (návod, srovnání, případová studie), tónu a obsahovým bodům ze zadání. Klíčová slova jsou v textu přirozeně.
 4. Odkazy: počet a cílové URL odpovídají poptávce nebo kotvám z přijetí nabídky, kotvy jsou správně (u volby "bez skloňování" přesně), odkazy fungují (200, bez přesměrování na jinou URL), odkaz je v těle textu.
 5. Značka: zápis názvu je přesný, značka se objevuje tam, kde měla, není zmíněna konkurence, kterou uživatel vyloučil.
 6. Fakta: čísla, ceny a tvrzení odpovídají zadání a profilu inzerenta; nic nepravdivého, žádné sliby výsledků, žádná regulovaná tvrzení navíc.
 7. Originalita: text není zkopírovaný (formulář nabízí odkaz na kontrolu originality), obrázky nejsou zjevně kradené.
 8. Kvalita: čitelnost, mezititulky, bez hrubých chyb, bez cizích odkazů a bannerů vložených do článku.
-9. Termín: dodáno kdy, lhůta 4 kalendářních dnů končí kdy.
+9. Termín: dodáno kdy, lhůta 4 dnů na schválení nebo připomínku končí kdy (potom článek přechází k rozhodčímu).
 
 Verdikt:
 1. Vše v pořádku nebo drobnosti, které cíli neškodí: doporučit Proplatit a poté ohodnotit.
 2. Konkrétní nedostatek, který lze opravit (špatná URL, chybějící kotva, chybějící část ze zadání, kratší text, faktická chyba): doporučit Připomínku s textem ze šablony.
 3. Zásadní rozpor (jiné téma, jiný web, kopírovaný text): Připomínka s jasným požadavkem na přepsání; pokud bloger nereaguje nebo se nedohodnete, věc jde do řešení sporů, kde provozovatel může objednávku stornovat s vrácením ceny.
-4. Článek už proplacený, který do dvou let zmizel nebo se změnil: otevřít u obchodu připomínku (tzv. problém); bloger je povinen napravit, jinak služba PlaCla vrací cenu.
+4. Článek už proplacený, který do dvou let zmizel nebo se změnil: otevřít u obchodu připomínku (tzv. problém); bloger je povinen napravit; když to neudělá, služba ho vyzve k vrácení odměny a po jejím vrácení vrací cenu článku inzerentovi.
 
 ## 7. Šablona připomínky blogerovi
 

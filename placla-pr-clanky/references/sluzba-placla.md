@@ -40,11 +40,11 @@ PlaCla není jen tržiště článků. Články se pravidly a kontrolou kvality 
 ## 3. Kredit a platby
 
 1. Účet je veden v Kč, ceny v administraci jsou bez DPH.
-2. Minimální dobití je 1 500 Kč bez DPH. Platí se v Pokladně bankovním převodem nebo kartou. U převodu přijde e-mail s platebními údaji a proformou v PDF, po přijetí platby daňový doklad v PDF. Jeden daňový doklad za dobití, ne za každý článek.
-3. Poptávka je aktivní jen tehdy, má-li inzerent dostatečný kredit. Bez kreditu poptávka čeká.
-4. Přijetím nabídky se cena článku zablokuje. Odečte se až po schválení článku inzerentem. Stornovaná nebo nedodaná objednávka blokaci uvolní.
-5. Nevyužitý kredit služba vrátí na žádost podanou přes interní podporu v administraci do 3 pracovních dnů, s opravným daňovým dokladem.
-6. Sezónní bonusy (například bonus za počet proplacených článků v měsíci) se připisují po kontaktování podpory; podmínky jsou vždy uvedené v administraci.
+2. Minimální dobití je 1 500 Kč bez DPH. Platí se v Pokladně bankovním převodem nebo online kartou. U převodu si inzerent v Pokladně vytvoří proformu (lze zaplatit i QR kódem), po připsání platby služba vystaví daňový doklad; doklady jsou ke stažení v Pokladně. Jeden daňový doklad za dobití, ne za každý článek.
+3. Poptávka se webům nabízí jen tehdy, má-li inzerent kredit aspoň na jeden článek, a přestane se nabízet, když kredit klesne pod jeho cenu. Bez kreditu poptávka čeká.
+4. Přijetím nabídky se cena článku zablokuje. Odečte se až po schválení článku inzerentem. Stornovaná objednávka blokaci uvolní.
+5. Nevyužitý kredit služba vrátí na požádání (chat, e-mail, telefon) do 3 pracovních dnů, s opravným daňovým dokladem.
+6. Občas běží bonusová akce ke kreditu: bonus se připíše sám s dobitím, které splní podmínku akce. Zda akce běží a jakou má podmínku, ukazuje Pokladna a Přehled; nikdy bonus neslibuj, pokud ho služba právě nenabízí.
 
 ## 4. Poptávka: druhy a pole formuláře
 
@@ -63,16 +63,16 @@ Bloger podle zadání článek napíše a publikuje na svém webu. Pole:
    c) Doplním ke každému článku zvlášť (links_mode 2). Kotvy a URL inzerent dodá při přijetí nabídky.
    d) Na uvážení blogera (links_mode 3).
    e) V článku žádné odkazy nechci (links_mode 4).
-5. Očekávání. Povinný výběr: Zlepšení ve vyhledávačích (SEO odkazy) [1], Zvýšení počtu zmínek o značce [2], Reálné návštěvníky a konverze [3], něco jiného [0]. Ukládá se jako text, blogeři ho vidí v detailu poptávky.
-6. Podrobné zadání. Minimum 250 znaků. Formulář nabízí průvodce ve čtyřech krocích: co má článek čtenáři dát (poradit, ukázat, porovnat, informovat), typ článku (třináct typů, viz brief-poptavky.md), tón (pozitivní, neutrální, odborný, konverzační), doplňující informace (co uvést, čemu se vyhnout).
+5. Očekávání. Povinný výběr: Zlepšení ve vyhledávačích (SEO, odkazy) [1], Dostat se do odpovědí AI (ChatGPT, Gemini, Perplexity) [4], Zvýšení počtu zmínek o značce [2], Reálné návštěvníky a konverze [3], něco jiného [0]. Ukládá se jako text, blogeři ho vidí v detailu poptávky.
+6. Podrobné zadání. Minimum 250 znaků. Vedle formuláře je Průvodce zadáním, který text zadání skládá z krátkých odpovědí: forma (Poradit, Informovat, Porovnat), o čem psát (hlavní body), pro koho je článek, značka nebo firma a co o ní má bloger vědět, kolik místa v článku dostane (jen zmínka, odstavec nebo doporučení v závěru, celý článek o nás), pravidla pro text (bez superlativů, nepsat za firmu v první osobě, nekopírovat web, nezmiňovat konkurenci, srozumitelně laikům), tón (Pozitivní, Věcný, Odborný), obrázky (podle blogera, z našeho webu, dodám sám) a nepovinné doplňky. Kotvy a adresy se do zadání nepíší, přebírají se z pole Práce s odkazy.
 7. Příloha. Jeden soubor jpg, png nebo docx (logo, fotky, podklady).
-8. Nabídnutá cena za 1 NS. Doporučená 800 Kč, minimum 450 Kč. Celková cena článku je cena za NS krát rozsah. Weby mohou nabídnout cenu vyšší.
-9. Rozsah v NS. 1 NS = 1 800 znaků, přibližně 300 slov. Smluvní minimum článku je 1 800 znaků, pokud poptávka neurčí jinak.
+8. Vaše nabídnutá cena. Doporučená cena za 1 NS je 800 Kč, minimum 450 Kč. Celková cena článku je cena za NS krát rozsah; pole po volbě rozsahu ukazuje celkovou cenu a ručně vepsané číslo se bere jako celková cena. Weby mohou nabídnout cenu vyšší.
+9. Rozsah v NS. Volí se 1, 1,5, 2, 3 nebo 5 NS. 1 NS = 1 800 znaků včetně mezer, přibližně 300 slov. Smluvní minimum článku je 1 800 znaků, pokud poptávka neurčí jinak.
 10. VIP poptávka (zaškrtávací pole). Cena od 1 200 Kč za NS. Služba PlaCla osobně vybere nejvhodnější weby a osloví je, inzerent pak vybírá z připravených nabídek. Vhodné, když inzerent nechce nabídky třídit sám nebo cílí na prestižnější média.
 
 ### Druh Pouze publikace
 
-Inzerent dodá hotový článek, bloger jej pouze umístí na svůj web. Cenu určuje inzerent jako paušál za článek (minimum se zobrazuje ve formuláři, nenásobí se rozsahem). Pole: téma článku (bez značky), URL webu nebo služby, podrobné zadání (minimum 150 znaků; stručně o čem článek je a pro jaký web se hodí, aby bloger poznal, zda mu sedí a do jaké rubriky ho zařadí), příloha, cena. Klíčová slova a očekávání se nevyplňují. Text článku se dodává při přijetí nabídky (v API pole article_text).
+Inzerent dodá hotový článek, bloger jej pouze umístí na svůj web. Cenu určuje inzerent jako paušál za článek (minimum se zobrazuje ve formuláři, nenásobí se rozsahem). Pole: téma článku (bez značky), URL webu nebo služby, podrobné zadání (minimum 150 znaků; stručně o čem článek je a pro jaký web se hodí, aby bloger poznal, zda mu sedí a do jaké rubriky ho zařadí), příloha, cena. Klíčová slova a očekávání se nevyplňují. Text článku jde dodat dvěma způsoby: jeden text pro všechny weby se vloží už u poptávky (do editoru, nebo nahráním dokumentu DOCX i s fotkami) a u každé objednávky ho lze ještě upravit, nebo se unikátní text vkládá až při přijetí každé nabídky. Titulní fotografii lze nechat na blogerovi, dodat jednu pro všechny, nebo ke každé objednávce jinou. Weby označené Okamžitá publikace vydají článek automaticky hned po přijetí nabídky, ostatní publikují ručně.
 
 ### Druh Napsání redakcí
 
@@ -80,11 +80,13 @@ Redakce PlaCla napíše článek podle zadání, inzerent si publikaci zařídí
 
 ### Co poptávka nemá
 
-Počet článků (přijmete tolik nabídek, kolik chcete), termín (bloger má 3 dny od přijetí), obory webů (relevanci řeší zadání a výběr z nabídek), požadavek na dofollow (odkazy se řídí pravidly vyhledávačů a webu).
+Počet článků (přijmete tolik nabídek, kolik chcete), termín (web má 3 dny od přijetí), obory webů (relevanci řeší zadání a výběr z nabídek), požadavek na dofollow (odkazy se řídí pravidly vyhledávačů a webu).
 
 ### Po odeslání
 
-Aktivní poptávku vidí ihned všichni blogeři, včetně klíčových slov, rozsahu a odměny. Nabídky přicházejí průběžně; inzerent dostává e-mail. K poptávce lze dodatečně přidat poznámku pro blogery. Poptávku lze deaktivovat a znovu aktivovat.
+Aktivní poptávku vidí ihned všichni blogeři, včetně klíčových slov, rozsahu a odměny. Adresu webu inzerenta, cílové adresy klíčových slov a přílohu ale bloger uvidí až po přijetí své nabídky; adresy napsané v textu zadání se mu do té doby skrývají. První nabídky přicházejí obvykle v řádu minut, další průběžně. E-mail o nabídkách chodí podle nastavení na stránce Oznámení (zvonek v hlavičce): o každé nabídce zvlášť, nebo souhrnně po 3, 6 nebo 12 hodinách, jednou denně či týdně.
+
+Úpravy po odeslání: tlačítko Upravit zadání mění zadání, klíčová slova, práci s odkazy a přílohu; název, cena, rozsah a druh se u existující poptávky změnit nedají. Weby, které článek právě píší, dostanou o změně zadání zprávu. Jinou cenu nebo rozsah získáte tlačítkem Zopakovat na kartě poptávky (založí novou poptávku se stejným zadáním) a pozastavením původní. K poptávce lze přidat poznámku pro blogery (upřesnění tématu nebo stylu; odkazy a klíčová slova do ní nepatří). Poptávku lze na Přehledu pozastavit a znovu spustit; pozastavená se webům nenabízí a nabídky k ní nejde přijímat.
 
 ## 5. Nabídky webů: co inzerent vidí a co může udělat
 
@@ -92,30 +94,32 @@ U každé nabídky:
 1. Název, URL a popis webu, cena nabídky (může být vyšší než cena poptávky).
 2. PlaClaRank: celkové skóre důvěryhodnosti webu 0 až 100. Kombinuje DA, spam skóre, odkazový profil a další signály.
 3. Verdikt: Zlatý, Stříbrný, Bronzový, Neprošel sítem. Vzniká z kontrol odkazového profilu (poměr DA a odkazujících domén, trend DA, spam skóre, poměr příchozích a odchozích odkazů, odkazová štědrost webu, úbytek domén, objem obsahu vůči autoritě, detekce expirovaných domén a PBN). "Neprošel sítem" znamená vážné problémy nebo nulovou DA.
-4. Domain Authority (DA), Page Authority (PA), spam skóre v %, návštěvnost za měsíc (UIP), odkazující domény, indexované stránky, trend DA, rozbalitelný seznam kontrol s vysvětlením.
+4. Domain Authority (DA), Page Authority (PA), spam skóre v %, návštěvnost za měsíc (UIP), odkazující domény, indexované stránky, trend DA, rozbalitelný seznam kontrol s vysvětlením. Verdikt se na stránce jmenuje Úroveň webu.
 5. Příznak, zda inzerent na webu už inzeroval.
 6. Komunikace s blogerem (bloger může k nabídce připojit zprávu, inzerent může odpovědět a nabídku přijmout).
 7. Doplňkové služby webu s cenami.
+8. U poptávky Pouze publikace označení Okamžitá publikace (článek vyjde hned po přijetí nabídky) a výběr rubriky webu.
 
-Nástroje stránky: filtry s předvolbami (PlaClaRank 60+ a 80+, cena, DA 30+ a 50+, PA, návštěvnost 10k+ a 100k+, spam do 15 %, odkazující domény 100+, indexované stránky), štítky verdiktů, filtr inzeroval / neinzeroval, řazení (PlaClaRank, cena, DA, PA, návštěvnost, spam), uložení filtru, export nabídek do CSV nebo XLSX a kopírování do schránky. Export obsahuje sloupce Název, URL, Cena (Kč), DA, PA, UIP/měs., PlaClaRank, Spam %, Domény, Stránky.
+Nástroje stránky: filtry s předvolbami (PlaClaRank 60+ a 80+, cena, DA 30+ a 50+, PA, návštěvnost 10k+ a 100k+, spam do 15 %, odkazující domény 100+, indexované stránky), štítky úrovně webu, filtr Jen weby, kde jsem ještě neinzeroval, filtr Jen weby s okamžitou publikací, řazení (PlaClaRank, cena, DA, PA, návštěvnost, spam), uložení filtru, tlačítko Export (CSV nebo XLSX) a Kopírovat do schránky. Export i kopie do schránky obsahují stejné sloupce: Název, URL, Cena (Kč), DA, PA, UIP/měs., PlaClaRank, Spam %, Domény, Stránky. Úroveň webu ani popis webu v nich nejsou.
 
 Akce u nabídky:
-1. Přijmout (zablokuje cenu z kreditu; lze zvolit doplňkové služby, doplnit kotvy a URL u volby "doplním ke každému článku", připojit poznámku blogerovi; u druhu Pouze publikace vložit text článku).
-2. Přijmout s nižší cenou, jen pokud to web povolil (u nabídky je to vidět; v API příznak lower_price_allowed); nejméně 75 % nabídnuté ceny. Bloger protinávrh přijme nebo odmítne.
-3. Odložit (nabídka jde stranou, lze ji vrátit).
-4. Odmítnout s důvodem: netematický web k poptávce, nekvalitní web, příliš drahá nabídka (s uvedením adekvátní ceny), jiný důvod. Důvod se ukládá jako zpětná vazba pro službu PlaCla, blogerovi se neposílá; odmítnutí je vůči blogerovi tiché.
+1. Přijmout (závazné, zablokuje cenu z kreditu; lze zvolit doplňkové služby, doplnit kotvy a URL u volby "doplním ke každému článku", připojit poznámku blogerovi; u druhu Pouze publikace vložit text článku). Nabídku nejde přijmout, když kredit na její cenu nestačí nebo je poptávka pozastavená; odložit, odmítnout a blokovat lze i tehdy.
+2. Přijmout s nižší cenou, jen pokud to web povolil (v API příznak lower_price_allowed). Objednávka vzniká hned, bloger nic neschvaluje. Na webu se tlačítko ukazuje u nabídek dražších, než je cena poptávky, a nejnižší možná částka je 75 % ceny poptávky; v konektoru a API je hranice 75 % nabídnuté ceny.
+3. Odložit (nabídka jde stranou, lze ji vrátit tlačítkem Vrátit do nabídek). Odmítnutou nabídku vrátit nejde.
+4. Odmítnout s důvodem: netematický web, nekvalitní web, příliš drahá nabídka (s uvedením adekvátní ceny), jiné. Důvod se ukládá jako zpětná vazba pro službu PlaCla; odmítnutí je vůči blogerovi tiché, žádná zpráva mu nejde, uvedenou adekvátní cenu ale u odmítnuté nabídky může vidět.
 5. Blokovat web (pro všechny poptávky inzerenta; otevřené nabídky webu zmizí).
-6. Odmítnout vše (hromadně všechny otevřené nabídky poptávky).
+6. Odmítnout zobrazené nabídky (hromadně; při zapnutém filtru se odmítnou jen nabídky, které filtru odpovídají).
 
 Nabídky se nezobrazují od webů, které mají dovolenou nebo pozastavení.
 
 ## 6. Průběh objednávky, lhůty, stavy
 
-1. Přijetí nabídky: kredit zablokován, bloger dostane zadání a odměnu.
-2. Bloger má 3 kalendářní dny na napsání článku a vložení URL ke schválení (doplňková služba expresního dodání lhůtu zkracuje). Bez dodání se objednávka stornuje a blokace uvolní. U doplňkové služby autorizace před publikací bloger nejdřív pošle text ke schválení a publikuje až po odsouhlasení.
-3. Dodaný článek: stav "ke schválení". Inzerent má 4 kalendářní dny na proplacení nebo připomínku.
-4. Proplacení: kredit se odečte, bloger dostane odměnu, inzerent může článek ohodnotit 1 až 5 hvězdičkami.
-5. Storno akceptace: inzerent může akceptovanou objednávku stornovat s krátkým zdůvodněním (vrátí blokaci), dokud není dodána.
+1. Přijetí nabídky: kredit zablokován, bloger dostane zadání.
+2. Web má 3 dny od objednávky na napsání článku a vložení URL ke schválení, u expresního dodání objednaný počet hodin. Obvykle to trvá 1 až 2 dny. Web může jednou požádat o posun termínu, nejvýš o 7 dní. Žádost přijde inzerentovi e-mailem a je vidět na Přehledu; inzerent ji schválí, nebo odmítne, a když do původního termínu nezareaguje, schválí se sama. Požádat lze i po termínu, dokud objednávka běží: nový termín se počítá od žádosti a inzerent má na rozhodnutí 24 hodin, potom se žádost schválí sama. Když web článek do termínu nedodá a o posun nepožádá (nebo inzerent posun odmítne), objednávku posoudí správce PlaCly: buď ji stornuje a kredit se odblokuje, nebo webu termín krátce prodlouží a dá inzerentovi vědět e-mailem. U doplňkové služby autorizace před publikací bloger nejdřív pošle text ke schválení a publikuje až po odsouhlasení.
+3. Dodaný článek: stav "ke schválení", na Přehledu v části Čeká na vaši reakci. Inzerent má 4 dny na proplacení nebo připomínku.
+4. Proplacení: kredit se odečte, bloger dostane odměnu, inzerent může článek ohodnotit. Víc čekajících článků lze proplatit hromadně (Schválit vše, Schválit po poptávkách).
+5. Storno: přijatou objednávku inzerent sám stornovat nemůže, na webu ani přes API. Stornovat ji může web (s důvodem, který inzerent uvidí) nebo správce PlaCly po zmeškaném termínu; blokace se tím uvolní. Když inzerent potřebuje objednávku zrušit, ať napíše webu zprávu k objednávce nebo podpoře.
+6. Změna po objednání: v komunikaci k objednávce lze zvolit Změnit klíčová slova a odkazy pro tento článek; změna méně než 24 hodin před termínem webu termín o den prodlouží.
 
 Stavy objednávky v API: nabidnuto, nabidnuto_vyssi (vyšší cena), akceptovano (píše se), ke_schvaleni, proplaceno, odmitnuto, arbitraz, arbitraz_neproplaceno, zruseno, storno, proplaceno_text.
 
@@ -123,11 +127,12 @@ Stavy objednávky v API: nabidnuto, nabidnuto_vyssi (vyšší cena), akceptovano
 
 1. Připomínka (reklamace): inzerent napíše, co je třeba v článku změnit. Bloger dostane e-mail, vede se vlákno v komunikaci k obchodu. Bloger opraví a znovu předloží.
 2. Pokud se strany nedohodnou, jde věc do řešení sporů (arbitráž). Rozhodčím je provozovatel. Může reklamaci zamítnout, uložit blogerovi úpravy ve lhůtě, nebo objednávku stornovat s vrácením ceny inzerentovi.
-3. Bez reakce inzerenta do 4 kalendářních dnů od dodání jde objednávka automaticky do řešení sporů, obě strany mají 3 dny na vyjádření, poté rozhoduje obsluha PlaCly (typicky o proplacení). Praktický důsledek: článek kontrolujte hned po dodání.
-4. Kontrola originality: u dodaného článku formulář nabízí odkaz na Copyscape.
-5. Komunikace s blogery probíhá výhradně přes službu PlaCla. Zprávy a připomínky mají být věcné k článku: bez pozdravů a rozloučení (doplňuje je systém), bez cen a bez kontaktů. Služba text kontroluje a s nálezy ho vrátí; odeslat beze změny lze jen vědomě.
-6. Problém u proplaceného článku: pokud článek do 2 let od zaplacení zmizí, změní se nebo přestane vést odkaz, inzerent u obchodu otevře připomínku (tzv. problém). Bloger má povinnost napravit; jinak služba PlaCla zjedná nápravu, případně vrátí cenu článku. Starší články už reklamovat nelze.
-7. Eskalace k arbitrovi (rozhodnutí obsluhy PlaCly) je vážný krok: vyžaduje zdůvodnění a výslovný souhlas inzerenta; používá se, když se strany ve vlákně připomínky nedohodnou.
+3. Bez reakce inzerenta do 4 dnů od dodání přechází článek automaticky k rozhodčímu, obě strany mají 3 dny na vyjádření a čtvrtý den rozhodčí rozhodne o proplacení, nebo neproplacení. Praktický důsledek: článek kontrolujte hned po dodání; kdo mlčí, nechává rozhodnutí na rozhodčím.
+4. Kontrola originality: u dodaného článku je tlačítko Zkontrolovat originalitu.
+5. Kompenzace: pokud se webu ani na druhý pokus nepodaří dodat článek podle zadání, služba vyplácí inzerentovi kompenzaci; její výši ukazuje Návod pro inzerenty ve službě.
+6. Komunikace s blogery probíhá výhradně přes službu PlaCla. Zprávy a připomínky mají být věcné k článku: bez pozdravů a rozloučení (doplňuje je systém), bez cen a bez kontaktů. Služba text kontroluje a s nálezy ho vrátí; odeslat beze změny lze jen vědomě.
+7. Problém u proplaceného článku: pokud článek do 2 let od zaplacení zmizí, změní se nebo přestane vést odkaz, inzerent u obchodu otevře připomínku (tzv. problém). Bloger má povinnost napravit; jinak služba PlaCla zjedná nápravu, případně vrátí cenu článku. Starší články už reklamovat nelze.
+8. Eskalace k arbitrovi (rozhodnutí obsluhy PlaCly) je vážný krok: vyžaduje zdůvodnění a výslovný souhlas inzerenta; používá se, když se strany ve vlákně připomínky nedohodnou.
 
 ## 8. Povinnosti blogera, které chrání inzerenta
 
@@ -141,7 +146,7 @@ Ze smluvních podmínek:
 
 ## 9. Doplňkové služby
 
-Globální (nabízí služba PlaCla u všech webů): autorizace textu před publikací (bloger nejdřív pošle text ke schválení). Ostatní služby si nastavuje každý web sám, typicky expresní dodání, delší rozsah navíc, další odkazy nebo URL v článku. Zobrazují se u nabídky s cenou a volí se při přijetí.
+Placené doplňky, které weby k článku nabízejí: delší článek, expresní dodání v hodinách, autorizace textu (web pošle článek ke schválení dřív, než vyjde) a vlastní služby webu, například sdílení článku na sociální síti. Zobrazují se u nabídky s cenou, volí se při přijetí a jejich cena se přičte k ceně článku.
 
 ## 10. Označování placených článků
 
@@ -149,4 +154,4 @@ Větší periodicky vycházející média (s vyšší cenovou hladinou článků
 
 ## 11. Podpora
 
-Chat v administraci, e-mail info@placla.cz, telefon 606 120 081, denně 6 až 20 h. Na podporu směřují i žádosti o vrácení kreditu, agenturní účty a připsání bonusů.
+Chat v administraci, e-mail info@placla.cz, telefon 606 120 081, denně 6 až 20 h. Na podporu směřují i žádosti o vrácení kreditu a agenturní účty.

@@ -1,6 +1,6 @@
 # Měření podle cíle poptávky
 
-Články ve službě PlaCla působí kumulativně: hodnota roste s počtem nezávislých webů v čase a nevyprchá jako placená reklama. Proto se měří jinak než PPC. Přímé prokliky z jednoho článku bývají nízké a nejsou hlavní metrika. Provozovatel nezaručuje počty zobrazení ani prokliků; co lze měřit, je posun v tom, na čem cíl stojí.
+Články ve službě PlaCla působí kumulativně: hodnota roste s počtem nezávislých webů v čase a nevyprchá jako placená reklama. Proto se měří jinak než PPC. Přímé prokliky z jednoho článku bývají nízké a nejsou hlavní metrika. Provozovatel nezaručuje počty zobrazení ani prokliků; co lze měřit, je posun v tom, na čem cíl stojí. Cíl Dostat se do odpovědí AI se měří stejně jako cíl zmínky o značce (část 4), hlavním měřítkem je test zmínek v AI.
 
 ## Obsah
 
@@ -46,8 +46,8 @@ Veď tabulku (soubor vedle skillu nebo list v tabulkovém editoru): web, URL čl
 Co realisticky čekat: placený odkaz bývá označen jako sponsored nebo nofollow, takže přímý přenos autority je omezený. Hlavní přínos je nepřímý: téma a klíčové slovo v kontextu relevantního webu, zmínka značky, provoz a signály důvěryhodnosti. Jeden odkaz zřídka pohne pozicí; sada relevantních odkazů v čase ano. První signály se objevují v řádu 2 až 4 týdnů, posun pozic v řádu 6 až 12 týdnů, plný efekt v řádu měsíců.
 
 Postup:
-1. Indexace článku: 1 až 2 týdny po publikaci ověř dotazem site:doména.cz "titulek" nebo přímo v Google. Neindexovaný článek po 4 týdnech: zkontroluj, že je přístupný z hlavní stránky nebo sekce (smluvní povinnost blogera), a napiš blogerovi přes komunikaci ve službě PlaCla.
-2. Odkaz: po 1, 3 a 6 měsících ověř, že článek žije, odkaz vede na správnou URL, kotva se nezměnila a stránka vrací 200. Zmizelý nebo změněný článek do dvou let od zaplacení řeš připomínkou u obchodu ve službě PlaCla (otevře se tzv. problém; bloger je povinen článek zobrazovat 24 měsíců, jinak se vrací cena), případně přes podporu.
+1. Indexace článku: 1 až 2 týdny po publikaci ověř dotazem site:doména.cz "titulek" nebo přímo v Google. Neindexovaný článek po 4 týdnech: zkontroluj, že je přístupný z hlavní stránky nebo sekce (smluvní povinnost blogera), a pošli připomínku k proplacenému článku (tabulka Proplacené články na Přehledu); běžná komunikace je u proplaceného článku už zavřená.
+2. Odkaz: po 1, 3 a 6 měsících ověř, že článek žije, odkaz vede na správnou URL, kotva se nezměnila a stránka vrací 200. Zmizelý nebo změněný článek do dvou let od zaplacení řeš připomínkou u obchodu ve službě PlaCla (otevře se tzv. problém; bloger je povinen článek zobrazovat 24 měsíců; když nenapraví, služba ho vyzve k vrácení odměny a po jejím vrácení vrací cenu článku inzerentovi), případně přes podporu.
 3. Pozice: každé 2 týdny zapisuj pozice cílových slov (Collabim, Marketing Miner). Hodnoť trend za 3 měsíce, ne týdenní výkyvy.
 4. Search Console: imprese cílové stránky a nové dotazy, na které se stránka zobrazuje. Růst impresí předchází růstu pozic.
 5. Odkazový profil: nové odkazující domény v Ahrefs, Collabim nebo Search Console; ověř, že se články objevily.

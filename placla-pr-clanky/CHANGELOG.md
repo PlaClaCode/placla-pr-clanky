@@ -1,5 +1,14 @@
 # Changelog skillu placla-pr-clanky
 
+## 0.3.2 (2026-12-23)
+Kontrola všech tvrzení skillu proti kódu služby a API, oprava nepřesností a zastaralých údajů.
+
+Služba: přijatou objednávku inzerent sám stornovat nemůže (nástroj `storno_akceptace` a endpoint `POST /deals/{id}/cancel` neexistují od 19. 12. 2026); nedodaný článek posuzuje správce PlaCly a web může jednou požádat o posun termínu. Po zmeškané lhůtě 4 dnů rozhoduje rozhodčí o proplacení, nebo neproplacení (dříve skill tvrdil, že mlčení znamená zaplatit). První nabídky chodí obvykle v řádu minut, e-mail o nich podle nastavení oznámení (jednotlivě, nebo souhrn). Cenu, název ani rozsah existující poptávky nejde změnit, jen zadání; vyšší cena znamená poptávku zopakovat. Export i Kopírovat do schránky mají stejné sloupce, bez úrovně webu a popisu. Odmítnutou nabídku nejde vrátit, odloženou ano. Přijetí s nižší cenou není protinávrh, objednávka vzniká hned. Očekávání má čtyři cíle včetně Dostat se do odpovědí AI. Průvodce zadáním má tři formy a tři tóny; třináct typů článku je pomůcka skillu, ne nabídka formuláře. Kotvy a adresy patří do párů, ne do textu zadání. Pole ceny ve formuláři drží celkovou cenu článku. Odstraněna nepodložená tvrzení (podpora vidí počet otevření poptávky, bonusy připisuje podpora, limit tří párů).
+
+API a konektor: kódy důvodu odmítnutí a `prijatelna_cena` / `fair_price`, chyba `cena_pod_minimem`, webhook `deal.refunded` místo `deal.paid`, obchod nemá `blog.url`, odpovědi 409 se u Idempotency-Key uchovávají, klíč nemá expiraci, stránkování jen u obchodů a pokladny, stav `storno` a `zruseno`. Upozornění na dvě chování konektoru z prosince 2026: `moje_obchody` ignoruje filtr `stav` a `zpravy_k_obchodu` může u nedodaného obchodu vrátit chybu.
+
+Skript `kontrola_clanku.py`: oprava porovnání domén (předpona www), odkaz se hledá jen v těle článku (menu a patička neprojdou), značka uvnitř adresy webu už není planá chyba a skloňovaný tvar se počítá, chyba serveru (404) se hlásí jako neprošlá dostupnost, přesměrování se vypíše, prostý text se porovnává bez ohledu na velikost písmen, `--kotva` bez `--odkaz` a běh bez kontrol končí chybou.
+
 ## 0.3.1 (2026-10-17)
 Aktualizace podle API z října 2026. Odstraněno varování, ať se asistent nespoléhá na `keyword_urls` a `klicova_slova`: server i schéma konektoru teď shodně používají objekty {keyword, url} a projde i řetězec "slovo | URL" (do té doby řetězce podle schématu končily chybou 500). Popsány hodnoty `links_mode` (1 skloňovat, 5 přesně, 2 ke každému článku, 3 na blogerovi, 4 bez odkazů; bez volby se při párech nastaví 1) a nové očekávání 4 = odpovědi AI. Podklady k publikaci přes API: `text_clanku` se `spolecny_text`, `titulni_fotografie`, `fotky` u poptávky i při akceptaci, nabídky s `instant_publish` a výběr rubriky `id_rubriky`; věta „přílohu API nepodporuje“ upřesněna (docx jen web, fotky přes API).
 
